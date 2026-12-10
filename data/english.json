@@ -1,0 +1,2955 @@
+{
+  "id": "english",
+  "name": "英语",
+  "icon": "🔤",
+  "examMinutes": 60,
+  "knowledge": [
+    {
+      "chapter": "Unit 1 How can we become good learners?",
+      "points": [
+        {
+          "title": "by doing 表方式",
+          "content": "by + 动名词表示“通过……方式”。例：I learn English by listening to tapes.（我通过听磁带学英语）I study by working with a group. 对方式提问用 How do you...?",
+          "tip": "by 是介词，后面必须接动名词 -ing，不能接动词原形。"
+        },
+        {
+          "title": "提建议的常用句型",
+          "content": "What/How about doing sth.? / Why not do sth.? / Why don't you do sth.? / Let's do sth. / Shall we do sth.? 例：What about going shopping?",
+          "tip": "about 后接动名词；Why not / Why don't you 后接动词原形。"
+        },
+        {
+          "title": "too...to... 结构",
+          "content": "too + 形容词/副词 + to do sth. 表示“太……而不能”。例：The boy is too young to go to school. = The boy isn't old enough to go to school.",
+          "tip": "too...to... 本身含否定意义，句中不可再加 not。"
+        }
+      ]
+    },
+    {
+      "chapter": "Unit 2 I think that mooncakes are delicious!",
+      "points": [
+        {
+          "title": "宾语从句三要素",
+          "content": "宾语三大考点：引导词、时态、语序，且必须用陈述句语序。that 可省；一般疑问句用 if/whether；特殊疑问句用疑问词。例：I don't know if he will come. / Do you know what he wants to buy?",
+          "tip": "主句是过去时时，从句要用相应的过去时态。"
+        },
+        {
+          "title": "What/How 感叹句",
+          "content": "What + a/an + adj. + 可数名词单数 + 主语 + 谓语！/ What + adj. + 复数或不可数名词 + 主语 + 谓语！How + adj./adv. + 主语 + 谓语！例：What a nice present it is! / How fast he runs!",
+          "tip": "先找中心词：中心词是名词用 what，是形容词或副词用 how。"
+        },
+        {
+          "title": "plan/refuse to do 与双宾语",
+          "content": "plan to do sth. 计划做；refuse to do sth. 拒绝做；give sb. sth. = give sth. to sb.。例：He planned to visit his uncle. / She refused to answer the question.",
+          "tip": "plan 和 refuse 后面接不定式 to do，不接动名词。"
+        }
+      ]
+    },
+    {
+      "chapter": "Unit 3 Could you please tell me where the restrooms are?",
+      "points": [
+        {
+          "title": "问路与指路用语",
+          "content": "问路：Could you tell me how to get to the park? 指路：Go straight. / Turn left/right. / next to / between...and...。例：The bank is next to the school.",
+          "tip": "Could you tell me 后接陈述语序的宾语从句；straight 是副词，无 -ly。"
+        },
+        {
+          "title": "疑问词+动词不定式",
+          "content": "疑问词 + to do 相当于宾语从句。例：I don't know how to solve the problem. = I don't know how I can solve the problem. / Can you tell me when to leave?",
+          "tip": "疑问词+to do 仍是简单句，不是从句，不需改变语序。"
+        },
+        {
+          "title": "prefer 的常用结构",
+          "content": "prefer sth. to sth.；prefer doing sth. to doing sth.；prefer to do sth. rather than do sth.。例：I prefer walking to sitting.",
+          "tip": "prefer...to... 中的 to 是介词，后接名词或动名词。"
+        }
+      ]
+    },
+    {
+      "chapter": "Unit 4 I used to be afraid of the dark.",
+      "points": [
+        {
+          "title": "used to do sth.",
+          "content": "used to do sth. 过去常常做某事（现在不做了）。例：He used to play football after school. 否定式为 didn't use to do 或 used not to do。",
+          "tip": "used to 后接动词原形；be used to doing 才是“习惯于做”。"
+        },
+        {
+          "title": "be interested in 与 -ed/-ing 形容词",
+          "content": "be interested in sth./doing sth. 对……感兴趣。interested 主语常是人，interesting 主语常是物。例：He is interested in math, but not in speaking English.",
+          "tip": "人感到有趣用 interested；物令人有趣用 interesting。"
+        },
+        {
+          "title": "反意疑问句",
+          "content": "前肯后否，前否后肯；疑问部分用代词。含 little/few/never/nothing/hardly 等否定词时，后用肯定式。例：He knows little English, does he? / Lily is a student, isn't she?",
+          "tip": "un-/im-/in-/dis- 等否定前缀的词视为肯定，疑问部分用否定。"
+        }
+      ]
+    },
+    {
+      "chapter": "Unit 5 What are the shirts made of?",
+      "points": [
+        {
+          "title": "be made of/from/up of",
+          "content": "be made of 看得出原材料（物理变化）；be made from 看不出原材料（化学变化）；be made up of 由……组成。例：The kite is made of paper. / The paper is made from wood.",
+          "tip": "成品能看出原样用 of，看不出用 from；组成用 up of。"
+        },
+        {
+          "title": "一般现在时的被动语态",
+          "content": "结构：am/is/are + 及物动词过去分词。例：Tea is grown in Hangzhou. / Chinese is spoken by many people. 主动变被动时，宾语变主语，主语变 by 短语（可省略）。",
+          "tip": "被动语态必须是及物动词；be 随主语单复数变化。"
+        },
+        {
+          "title": "It seems that... 句型",
+          "content": "It seems that + 从句 = seem to do sth.，意为“看起来似乎……”。例：It seems that he was late for the train. / They seem to find the way.",
+          "tip": "句型中的 it 是形式主语，不能用其他代词替换。"
+        }
+      ]
+    },
+    {
+      "chapter": "Unit 6 When was it invented?",
+      "points": [
+        {
+          "title": "一般过去时的被动语态",
+          "content": "结构：was/were + 过去分词。例：A lot of trees were planted here last year. / The telephone was invented by Bell. 情态动词被动：情态动词 + be + 过去分词。",
+          "tip": "be 有人称、数和时态变化，过去分词拼写要准确。"
+        },
+        {
+          "title": "by accident 与 by mistake",
+          "content": "by accident 偶然地；by mistake 错误地。例：I met her by accident at the bus stop. / I took the umbrella by mistake. / Pens are used for writing.",
+          "tip": "两个短语中名词前不加冠词；be used for 后接动名词。"
+        },
+        {
+          "title": "not...until... 句型",
+          "content": "not...until... 意为“直到……才……”。例：I didn't go to bed until I finished my work.（直到完成工作我才睡觉）He didn't leave until the rain stopped.",
+          "tip": "主句用否定形式，until 后接时间点或从句。"
+        }
+      ]
+    },
+    {
+      "chapter": "Unit 7 Teenagers should be allowed to choose their own clothes.",
+      "points": [
+        {
+          "title": "should be allowed to do",
+          "content": "be allowed to do sth. 被允许做某事；allow sb. to do sth. 允许某人做。例：Teenagers should be allowed to choose their own clothes.",
+          "tip": "be allowed 后接不定式 to do，被动结构别漏掉 be。"
+        },
+        {
+          "title": "stop doing 与 stop to do",
+          "content": "stop doing sth. 停止正在做的事；stop to do sth. 停下来去做另一件事。例：Please stop talking. The baby is sleeping. / He stopped to have a rest.",
+          "tip": "doing 表停止当前动作，to do 表停下来去做别的事。"
+        },
+        {
+          "title": "花费动词 take/spend/cost/pay",
+          "content": "It takes sb. time to do sth.；sb. spend ... on sth. 或 (in) doing；sth. cost sb. money；sb. pay money for sth.。例：It took me 10 days to read the book.",
+          "tip": "take 主语常是 it，spend/pay 主语是人，cost 主语是物。"
+        }
+      ]
+    },
+    {
+      "chapter": "Unit 8 It must belong to Carla.",
+      "points": [
+        {
+          "title": "情态动词表推测",
+          "content": "must 一定（可能性很大）；may/might/could 可能；can't 不可能。后接动词原形或 be 表对现在的推测。例：He must be tired. / The book can't be Tom's.",
+          "tip": "肯定推测用 must，其否定推测用 can't，不用 mustn't。"
+        },
+        {
+          "title": "because 与 because of",
+          "content": "because 后接完整从句；because of 后接名词、代词或名词性短语。例：I do it because I like it. / I had to move because of my job.",
+          "tip": "because of 后不能接句子；because 后必须有主谓结构。"
+        },
+        {
+          "title": "不定代词的形容词后置",
+          "content": "形容词修饰 something/anything/nothing/everything 等不定代词时要后置。例：There is nothing strange in the room. / I have something important to tell you.",
+          "tip": "不定代词被形容词修饰时，形容词放在其后。"
+        }
+      ]
+    },
+    {
+      "chapter": "Unit 9 I like music that I can dance to.",
+      "points": [
+        {
+          "title": "remind sb. of sth.",
+          "content": "remind sb. of sth. 使某人想起……。例：The music reminds me of Brazilian dance music. / The old photo reminds me of my childhood.",
+          "tip": "固定搭配介词是 of，不要用 to 或 about。"
+        },
+        {
+          "title": "dance to 与 along with",
+          "content": "dance to sth. 随着……跳舞（介词用 to）；along with 伴随，同……一道。例：She likes dancing to the music. / I will go along with you.",
+          "tip": "dance to 不能用 with；along with 后接名词或代词。"
+        },
+        {
+          "title": "be sure to do 与 on display",
+          "content": "be sure to do sth. 一定做某事；on display 展览、展出；can't stand 不能忍受。例：It is sure to snow. / The paintings are on display in the museum.",
+          "tip": "on display 中间不加冠词；be sure 后接不定式。"
+        }
+      ]
+    },
+    {
+      "chapter": "Unit 10 You're supposed to shake hands.",
+      "points": [
+        {
+          "title": "be supposed to do",
+          "content": "be supposed to do sth. 应该做某事。例：We are supposed to stop smoking. / You should have asked what you were supposed to wear.（should have done 表本该做却没做）",
+          "tip": "supposed 后用不定式 to do；should have done 含责备意味。"
+        },
+        {
+          "title": "be used to doing 辨析",
+          "content": "used to do 过去常常；be/get used to doing 习惯于；be used to do / be used for doing 被用来做。例：I am used to washing clothes. / The knives are used to cut things.",
+          "tip": "to 后接原形还是 -ing 决定含义，务必结合主语判断。"
+        },
+        {
+          "title": "after all 与 on time/in time",
+          "content": "after all 毕竟、终究；on time 按时；in time 及时；drop by 顺便拜访。例：After all, he is only a child. / We should be on time for class.",
+          "tip": "on time 强调准时，in time 强调来得及。"
+        }
+      ]
+    },
+    {
+      "chapter": "Unit 11 Sad movies make me cry.",
+      "points": [
+        {
+          "title": "make sb. + 形容词/动词原形",
+          "content": "make + 宾语 + 形容词，或 make + 宾语 + 省略 to 的不定式。例：The good news made us happy. / My parents make me do homework. 被动：She was made to work.",
+          "tip": "主动 make sb. do 不带 to；变为被动后必须加 to。"
+        },
+        {
+          "title": "the more..., the more...",
+          "content": "the more..., the more... 意为“越……越……”。例：The more you read, the more you will learn. / The harder he works, the happier he feels.",
+          "tip": "两个 the 都不能省略，后面接比较级形式。"
+        },
+        {
+          "title": "feel like doing",
+          "content": "feel like doing sth. 想要做某事（like 后接动名词）。例：I don't feel like eating. / I don't feel like cooking. Let's eat out.",
+          "tip": "feel like 后接动词 -ing，不能接 to do。"
+        }
+      ]
+    },
+    {
+      "chapter": "Unit 12 Life is full of the unexpected.",
+      "points": [
+        {
+          "title": "by the time 与过去完成时",
+          "content": "by the time 引导时间状语从句：从句用一般过去时，主句用过去完成时 had + 过去分词。例：By the time I got outside, the bus had already left.",
+          "tip": "过去完成时表示“过去的过去”，had 后接过去分词。"
+        },
+        {
+          "title": "leave sth. 与 forget",
+          "content": "leave sth. in/on/at + 地点 把某物忘在某处；forget 后不接具体地点。例：I left my book on the desk. / I forgot my umbrella yesterday.",
+          "tip": "有具体地点用 leave，没有地点用 forget。"
+        },
+        {
+          "title": "so...that... 句型",
+          "content": "so + 形容词/副词 + that + 从句，意为“如此……以至于……”。例：This book is so interesting that everyone wants to read it.",
+          "tip": "so 后接形容词或副词，that 后接完整句子。"
+        }
+      ]
+    },
+    {
+      "chapter": "Unit 13 We're trying to save the earth!",
+      "points": [
+        {
+          "title": "不定式作目的状语",
+          "content": "动词不定式作目的状语：To cut down air pollution, we should take the bus. 也可用 in order to / so as to。例：He got up early in order to catch the first bus.",
+          "tip": "so as to 只能放句尾；in order to 句首句尾都可以。"
+        },
+        {
+          "title": "not only...but also...",
+          "content": "not only...but also... 不仅……而且……，连接并列成分；连接主语时谓语与靠近的主语一致。例：Not only you but also he has to leave. / She not only plays well but also writes music.",
+          "tip": "连接主语时谓语动词遵循就近原则。"
+        },
+        {
+          "title": "环保短语归纳",
+          "content": "throw litter into the river 往河里扔垃圾；cut down air pollution 减少空气污染；take action 采取行动；turn off 关掉；make a difference 产生影响；play a part in 参与。",
+          "tip": "turn off 的宾语是代词时须放中间：turn it off。"
+        }
+      ]
+    },
+    {
+      "chapter": "Unit 14 I remember meeting all of you in Grade 7.",
+      "points": [
+        {
+          "title": "look forward to doing",
+          "content": "look forward to doing sth. 期望做某事，其中 to 是介词，后接名词或动名词。例：I'm looking forward to going to senior high school. / We look forward to your reply.",
+          "tip": "look forward to 后绝不接动词原形。"
+        },
+        {
+          "title": "no matter + 疑问词",
+          "content": "no matter + 疑问词 = 疑问词 + ever，引导让步状语从句。例：No matter who you are, you must obey the rules. / No matter how hard he works, he can't make it.",
+          "tip": "no matter 只能引导让步状语从句，不能引导名词性从句。"
+        },
+        {
+          "title": "set out 与 set off",
+          "content": "set out 出发、着手；set out to do sth. 开始做某事；set off 动身、出发；set up 建立。例：As you set out on your new journey, you shouldn't forget where you came from.",
+          "tip": "set out to do 接不定式；set about doing 接动名词。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "english_p01",
+      "type": "choice",
+      "question": "—How do you study for a test? —I study ___ listening to tapes.",
+      "options": [
+        "A. in",
+        "B. by",
+        "C. with",
+        "D. on"
+      ],
+      "answer": "B",
+      "analysis": "by + 动名词表示“通过某种方式”，by listening to tapes 意为“通过听磁带”，故选 B。对应知识点：by doing 表方式。",
+      "kp": "by doing 表方式",
+      "chapter": "Unit 1",
+      "score": 5,
+      "level": "基础"
+    },
+    {
+      "id": "english_p02",
+      "type": "fill",
+      "question": "Why not ___ (ask) your teacher for help when you have problems?",
+      "options": [],
+      "answer": "ask",
+      "analysis": "Why not + 动词原形，是提建议句型，意为“为什么不做……”，故填 ask。对应知识点：提建议的常用句型。",
+      "kp": "提建议的常用句型",
+      "chapter": "Unit 1",
+      "score": 5,
+      "level": "基础"
+    },
+    {
+      "id": "english_p03",
+      "type": "choice",
+      "question": "___ interesting story it is!",
+      "options": [
+        "A. What",
+        "B. What an",
+        "C. How",
+        "D. How an"
+      ],
+      "answer": "B",
+      "analysis": "中心词 story 是可数名词单数，且 interesting 以元音音素开头，用 What an + adj. + 单数名词，故选 B。对应知识点：What/How 感叹句。",
+      "kp": "What/How 感叹句",
+      "chapter": "Unit 2",
+      "score": 5,
+      "level": "基础"
+    },
+    {
+      "id": "english_p04",
+      "type": "judge",
+      "question": "宾语从句必须使用陈述句语序，不能用疑问句语序。",
+      "options": [],
+      "answer": "正确",
+      "analysis": "宾语从句三要素为引导词、时态和语序，其中语序必须是陈述句语序，如 I don't know where he lives，故说法正确。对应知识点：宾语从句三要素。",
+      "kp": "宾语从句三要素",
+      "chapter": "Unit 2",
+      "score": 5,
+      "level": "基础"
+    },
+    {
+      "id": "english_p05",
+      "type": "fill",
+      "question": "I don't know how ___ (solve) the problem. Can you help me?",
+      "options": [],
+      "answer": "to solve",
+      "analysis": "“疑问词 + 动词不定式”相当于宾语从句，how to solve the problem = how I can solve the problem，故填 to solve。对应知识点：疑问词+动词不定式。",
+      "kp": "疑问词+动词不定式",
+      "chapter": "Unit 3",
+      "score": 5,
+      "level": "基础"
+    },
+    {
+      "id": "english_p06",
+      "type": "choice",
+      "question": "My uncle ___ to be a teacher, but now he is a doctor.",
+      "options": [
+        "A. use",
+        "B. used",
+        "C. using",
+        "D. uses"
+      ],
+      "answer": "B",
+      "analysis": "used to do sth. 表示“过去常常做某事（现在不做了）”，与 but now 呼应，故选 B。对应知识点：used to do sth.。",
+      "kp": "used to do sth.",
+      "chapter": "Unit 4",
+      "score": 5,
+      "level": "基础"
+    },
+    {
+      "id": "english_p07",
+      "type": "choice",
+      "question": "The paper is made ___ wood.",
+      "options": [
+        "A. of",
+        "B. from",
+        "C. in",
+        "D. by"
+      ],
+      "answer": "B",
+      "analysis": "纸由木头制成，成品中看不出原材料，是化学变化，用 be made from，故选 B。对应知识点：be made of/from/up of。",
+      "kp": "be made of/from/up of",
+      "chapter": "Unit 5",
+      "score": 5,
+      "level": "基础"
+    },
+    {
+      "id": "english_p08",
+      "type": "choice",
+      "question": "A lot of trees ___ here last year.",
+      "options": [
+        "A. plant",
+        "B. planted",
+        "C. were planted",
+        "D. are planted"
+      ],
+      "answer": "C",
+      "analysis": "trees 是动作 plant 的承受者，且时间是 last year，用一般过去时的被动语态 were + 过去分词，故选 C。对应知识点：一般过去时的被动语态。",
+      "kp": "一般过去时的被动语态",
+      "chapter": "Unit 6",
+      "score": 5,
+      "level": "中等"
+    },
+    {
+      "id": "english_p09",
+      "type": "choice",
+      "question": "Teenagers should ___ to choose their own clothes.",
+      "options": [
+        "A. allow",
+        "B. be allowed",
+        "C. allowed",
+        "D. allowing"
+      ],
+      "answer": "B",
+      "analysis": "青少年是“被允许”选择衣服，should 后接 be + 过去分词构成被动语态，故选 B。对应知识点：should be allowed to do。",
+      "kp": "should be allowed to do",
+      "chapter": "Unit 7",
+      "score": 5,
+      "level": "基础"
+    },
+    {
+      "id": "english_p10",
+      "type": "judge",
+      "question": "must 表示肯定推测时，其否定形式是 mustn't。",
+      "options": [],
+      "answer": "错误",
+      "analysis": "must 表推测时，否定推测要用 can't（不可能），mustn't 意为“禁止”，不能表推测，故说法错误。对应知识点：情态动词表推测。",
+      "kp": "情态动词表推测",
+      "chapter": "Unit 8",
+      "score": 5,
+      "level": "中等"
+    },
+    {
+      "id": "english_p11",
+      "type": "choice",
+      "question": "The music reminds me ___ my happy childhood.",
+      "options": [
+        "A. to",
+        "B. of",
+        "C. with",
+        "D. at"
+      ],
+      "answer": "B",
+      "analysis": "remind sb. of sth. 是固定搭配，意为“使某人想起某事”，故选 B。对应知识点：remind sb. of sth.。",
+      "kp": "remind sb. of sth.",
+      "chapter": "Unit 9",
+      "score": 5,
+      "level": "基础"
+    },
+    {
+      "id": "english_p12",
+      "type": "choice",
+      "question": "We are supposed ___ hands when we meet for the first time.",
+      "options": [
+        "A. shake",
+        "B. shaking",
+        "C. to shake",
+        "D. shook"
+      ],
+      "answer": "C",
+      "analysis": "be supposed to do sth. 意为“应该做某事”，supposed 后接不定式，故选 C。对应知识点：be supposed to do。",
+      "kp": "be supposed to do",
+      "chapter": "Unit 10",
+      "score": 5,
+      "level": "基础"
+    },
+    {
+      "id": "english_p13",
+      "type": "choice",
+      "question": "The sad news made us ___.",
+      "options": [
+        "A. sad",
+        "B. sadly",
+        "C. sadness",
+        "D. to sad"
+      ],
+      "answer": "A",
+      "analysis": "make + 宾语 + 形容词，表示“使……处于某种状态”，sad 是形容词作宾语补足语，故选 A。对应知识点：make sb. + 形容词/动词原形。",
+      "kp": "make sb. + 形容词/动词原形",
+      "chapter": "Unit 11",
+      "score": 5,
+      "level": "基础"
+    },
+    {
+      "id": "english_p14",
+      "type": "choice",
+      "question": "By the time I got outside, the bus ___ already ___.",
+      "options": [
+        "A. has; left",
+        "B. had; left",
+        "C. was; leaving",
+        "D. will; leave"
+      ],
+      "answer": "B",
+      "analysis": "by the time 引导的从句用一般过去时，主句表示“过去的过去”用过去完成时 had + 过去分词，故选 B。对应知识点：by the time 与过去完成时。",
+      "kp": "by the time 与过去完成时",
+      "chapter": "Unit 12",
+      "score": 5,
+      "level": "中等"
+    },
+    {
+      "id": "english_x_001",
+      "type": "choice",
+      "question": "—How do you improve your English? —I improve it ___ reading aloud every morning.",
+      "options": [
+        "A. in",
+        "B. by",
+        "C. with",
+        "D. for"
+      ],
+      "answer": "B",
+      "analysis": "by + 动名词表示“通过某种方式”，by reading aloud 意为“通过朗读”，故选 B。对应知识点：by doing 表方式。",
+      "kp": "by doing 表方式",
+      "chapter": "Unit 1 How can we become good learners?",
+      "score": 12,
+      "level": "基础"
+    },
+    {
+      "id": "english_x_002",
+      "type": "judge",
+      "question": "I learned a lot of new words by watching English movies.",
+      "answer": "正确",
+      "analysis": "by watching English movies 是“by + 动名词”结构，表示“通过看英语电影”这一方式，用法正确。对应知识点：by doing 表方式。",
+      "kp": "by doing 表方式",
+      "chapter": "Unit 1 How can we become good learners?",
+      "score": 16,
+      "level": "中等"
+    },
+    {
+      "id": "english_x_003",
+      "type": "choice",
+      "question": "—___ do you study for a test? —I study ___ working with a group.",
+      "options": [
+        "A. What; by",
+        "B. How; by",
+        "C. How; with",
+        "D. What; with"
+      ],
+      "answer": "B",
+      "analysis": "对方式提问用 How do you...?，回答用 by + 动名词表方式，故选 B。对应知识点：by doing 表方式。",
+      "kp": "by doing 表方式",
+      "chapter": "Unit 1 How can we become good learners?",
+      "score": 20,
+      "level": "较难"
+    },
+    {
+      "id": "english_x_004",
+      "type": "fill",
+      "question": "Why not ___ (ask) your teacher for help when you have problems?",
+      "options": [],
+      "answer": "ask",
+      "analysis": "Why not + 动词原形是提建议句型，意为“为什么不……”，故填 ask。对应知识点：提建议的常用句型。",
+      "kp": "提建议的常用句型",
+      "chapter": "Unit 1 How can we become good learners?",
+      "score": 12,
+      "level": "基础"
+    },
+    {
+      "id": "english_x_005",
+      "type": "judge",
+      "question": "What about going out for a walk after dinner?",
+      "answer": "正确",
+      "analysis": "What about + 动名词是提建议句型，about 是介词，going 用动名词形式，句子正确。对应知识点：提建议的常用句型。",
+      "kp": "提建议的常用句型",
+      "chapter": "Unit 1 How can we become good learners?",
+      "score": 16,
+      "level": "中等"
+    },
+    {
+      "id": "english_x_006",
+      "type": "choice",
+      "question": "—I'm afraid I can't finish the work. —___ ask your classmates for help?",
+      "options": [
+        "A. Why not",
+        "B. What about",
+        "C. How about",
+        "D. Let's"
+      ],
+      "answer": "A",
+      "analysis": "Why not + 动词原形 ask 符合提建议句型；What/How about 后须接动名词，Let's 后接陈述句，故选 A。对应知识点：提建议的常用句型。",
+      "kp": "提建议的常用句型",
+      "chapter": "Unit 1 How can we become good learners?",
+      "score": 20,
+      "level": "较难"
+    },
+    {
+      "id": "english_x_007",
+      "type": "choice",
+      "question": "The little boy is ___ young ___ go to school.",
+      "options": [
+        "A. so; that",
+        "B. too; to",
+        "C. very; to",
+        "D. enough; to"
+      ],
+      "answer": "B",
+      "analysis": "too + 形容词 + to do 表示“太……而不能”，句意为“小男孩太小不能上学”，故选 B。对应知识点：too...to... 结构。",
+      "kp": "too...to... 结构",
+      "chapter": "Unit 1 How can we become good learners?",
+      "score": 12,
+      "level": "基础"
+    },
+    {
+      "id": "english_x_008",
+      "type": "judge",
+      "question": "The boy is too young not to go to school.",
+      "answer": "错误",
+      "analysis": "too...to... 本身含否定意义，句中不可再加 not，应改为 The boy is too young to go to school，故说法错误。对应知识点：too...to... 结构。",
+      "kp": "too...to... 结构",
+      "chapter": "Unit 1 How can we become good learners?",
+      "score": 16,
+      "level": "中等"
+    },
+    {
+      "id": "english_x_009",
+      "type": "fill",
+      "question": "The boy is too young to go to school. = The boy isn't ___ ___ to go to school.",
+      "options": [],
+      "answer": "old enough",
+      "analysis": "too...to...（太……而不能）可与 not + adj. + enough to do 转换，young 对应 old，故填 old enough。对应知识点：too...to... 结构。",
+      "kp": "too...to... 结构",
+      "chapter": "Unit 1 How can we become good learners?",
+      "score": 20,
+      "level": "较难"
+    },
+    {
+      "id": "english_x_010",
+      "type": "choice",
+      "question": "I don't know ___ he will come tomorrow.",
+      "options": [
+        "A. that",
+        "B. if",
+        "C. what",
+        "D. which"
+      ],
+      "answer": "B",
+      "analysis": "一般疑问句变为宾语从句时用 if/whether 引导，意为“是否”，故选 B。对应知识点：宾语从句三要素。",
+      "kp": "宾语从句三要素",
+      "chapter": "Unit 2 I think that mooncakes are delicious!",
+      "score": 12,
+      "level": "基础"
+    },
+    {
+      "id": "english_x_011",
+      "type": "judge",
+      "question": "Do you know where does he live?",
+      "answer": "错误",
+      "analysis": "宾语从句必须用陈述句语序，应为 Do you know where he lives?，故说法错误。对应知识点：宾语从句三要素。",
+      "kp": "宾语从句三要素",
+      "chapter": "Unit 2 I think that mooncakes are delicious!",
+      "score": 16,
+      "level": "中等"
+    },
+    {
+      "id": "english_x_012",
+      "type": "choice",
+      "question": "Tom said that he ___ his homework when his mother came in.",
+      "options": [
+        "A. is doing",
+        "B. was doing",
+        "C. does",
+        "D. will do"
+      ],
+      "answer": "B",
+      "analysis": "主句 said 是过去时，从句要用相应的过去时态；when 引导的动作发生时“正在做作业”，用过去进行时 was doing，故选 B。对应知识点：宾语从句三要素。",
+      "kp": "宾语从句三要素",
+      "chapter": "Unit 2 I think that mooncakes are delicious!",
+      "score": 20,
+      "level": "较难"
+    },
+    {
+      "id": "english_x_013",
+      "type": "choice",
+      "question": "___ nice present it is!",
+      "options": [
+        "A. What",
+        "B. What a",
+        "C. How",
+        "D. How a"
+      ],
+      "answer": "B",
+      "analysis": "中心词 present 是可数名词单数，用 What a + 形容词 + 单数名词 + 主语 + 谓语，故选 B。对应知识点：What/How 感叹句。",
+      "kp": "What/How 感叹句",
+      "chapter": "Unit 2 I think that mooncakes are delicious!",
+      "score": 12,
+      "level": "基础"
+    },
+    {
+      "id": "english_x_014",
+      "type": "judge",
+      "question": "How fast he runs!",
+      "answer": "正确",
+      "analysis": "中心词 fast 是副词，用 How + 副词 + 主语 + 谓语，感叹句结构正确。对应知识点：What/How 感叹句。",
+      "kp": "What/How 感叹句",
+      "chapter": "Unit 2 I think that mooncakes are delicious!",
+      "score": 16,
+      "level": "中等"
+    },
+    {
+      "id": "english_x_015",
+      "type": "choice",
+      "question": "___ useful advice you gave me!",
+      "options": [
+        "A. What",
+        "B. What a",
+        "C. How",
+        "D. How a"
+      ],
+      "answer": "A",
+      "analysis": "advice 是不可数名词，中心词是名词用 What，结构为 What + 形容词 + 不可数名词 + 主语 + 谓语，不能用 a，故选 A。对应知识点：What/How 感叹句。",
+      "kp": "What/How 感叹句",
+      "chapter": "Unit 2 I think that mooncakes are delicious!",
+      "score": 20,
+      "level": "较难"
+    },
+    {
+      "id": "english_x_016",
+      "type": "fill",
+      "question": "She refused ___ (answer) the question.",
+      "options": [],
+      "answer": "to answer",
+      "analysis": "refuse to do sth. 意为“拒绝做某事”，后接不定式，故填 to answer。对应知识点：plan/refuse to do 与双宾语。",
+      "kp": "plan/refuse to do 与双宾语",
+      "chapter": "Unit 2 I think that mooncakes are delicious!",
+      "score": 12,
+      "level": "基础"
+    },
+    {
+      "id": "english_x_017",
+      "type": "judge",
+      "question": "He planned visiting his uncle last weekend.",
+      "answer": "错误",
+      "analysis": "plan 后接不定式 to do，不接动名词，应为 He planned to visit his uncle，故说法错误。对应知识点：plan/refuse to do 与双宾语。",
+      "kp": "plan/refuse to do 与双宾语",
+      "chapter": "Unit 2 I think that mooncakes are delicious!",
+      "score": 16,
+      "level": "中等"
+    },
+    {
+      "id": "english_x_018",
+      "type": "choice",
+      "question": "He gave a book ___ me. = He gave ___ a book.",
+      "options": [
+        "A. to; me",
+        "B. for; me",
+        "C. to; I",
+        "D. for; I"
+      ],
+      "answer": "A",
+      "analysis": "give sb. sth. = give sth. to sb.，双宾语转换用介词 to，且动词后用宾格 me，故选 A。对应知识点：plan/refuse to do 与双宾语。",
+      "kp": "plan/refuse to do 与双宾语",
+      "chapter": "Unit 2 I think that mooncakes are delicious!",
+      "score": 20,
+      "level": "较难"
+    },
+    {
+      "id": "english_x_019",
+      "type": "choice",
+      "question": "—Could you tell me how to get to the park? —___",
+      "options": [
+        "A. Go straight and turn left.",
+        "B. Yes, I could.",
+        "C. It's Sunday.",
+        "D. I'm fine."
+      ],
+      "answer": "A",
+      "analysis": "问路后应给出指路用语，Go straight and turn left. 意为“直走然后左转”，故选 A。对应知识点：问路与指路用语。",
+      "kp": "问路与指路用语",
+      "chapter": "Unit 3 Could you please tell me where the restrooms are?",
+      "score": 12,
+      "level": "基础"
+    },
+    {
+      "id": "english_x_020",
+      "type": "judge",
+      "question": "Go straightly and turn right at the second crossing.",
+      "answer": "错误",
+      "analysis": "straight 本身是副词，没有 -ly 形式，应为 Go straight and turn right，故说法错误。对应知识点：问路与指路用语。",
+      "kp": "问路与指路用语",
+      "chapter": "Unit 3 Could you please tell me where the restrooms are?",
+      "score": 16,
+      "level": "中等"
+    },
+    {
+      "id": "english_x_021",
+      "type": "choice",
+      "question": "Could you tell me where the restrooms ___?",
+      "options": [
+        "A. are",
+        "B. is",
+        "C. were",
+        "D. was"
+      ],
+      "answer": "A",
+      "analysis": "Could you tell me 后接陈述语序的宾语从句；restrooms 是复数，且陈述客观存在用一般现在时 are，故选 A。对应知识点：问路与指路用语。",
+      "kp": "问路与指路用语",
+      "chapter": "Unit 3 Could you please tell me where the restrooms are?",
+      "score": 20,
+      "level": "较难"
+    },
+    {
+      "id": "english_x_022",
+      "type": "fill",
+      "question": "I don't know what ___ (do) next.",
+      "options": [],
+      "answer": "to do",
+      "analysis": "“疑问词 + 动词不定式”作宾语，what to do next 意为“接下来做什么”，故填 to do。对应知识点：疑问词+动词不定式。",
+      "kp": "疑问词+动词不定式",
+      "chapter": "Unit 3 Could you please tell me where the restrooms are?",
+      "score": 12,
+      "level": "基础"
+    },
+    {
+      "id": "english_x_023",
+      "type": "judge",
+      "question": "Can you tell me when to leave?",
+      "answer": "正确",
+      "analysis": "when to leave 是“疑问词 + 动词不定式”结构，作 tell 的宾语，仍是简单句，用法正确。对应知识点：疑问词+动词不定式。",
+      "kp": "疑问词+动词不定式",
+      "chapter": "Unit 3 Could you please tell me where the restrooms are?",
+      "score": 16,
+      "level": "中等"
+    },
+    {
+      "id": "english_x_024",
+      "type": "choice",
+      "question": "I don't know ___ the problem. Can you help me?",
+      "options": [
+        "A. how solve",
+        "B. how to solve",
+        "C. how solving",
+        "D. how can solve"
+      ],
+      "answer": "B",
+      "analysis": "“疑问词 + to do”相当于宾语从句，how to solve the problem = how I can solve the problem，且用简单句语序，故选 B。对应知识点：疑问词+动词不定式。",
+      "kp": "疑问词+动词不定式",
+      "chapter": "Unit 3 Could you please tell me where the restrooms are?",
+      "score": 20,
+      "level": "较难"
+    },
+    {
+      "id": "english_x_025",
+      "type": "choice",
+      "question": "I prefer walking ___ sitting on Sundays.",
+      "options": [
+        "A. to",
+        "B. than",
+        "C. for",
+        "D. with"
+      ],
+      "answer": "A",
+      "analysis": "prefer doing sth. to doing sth. 意为“宁愿做某事而不愿做另一件事”，其中 to 是介词，故选 A。对应知识点：prefer 的常用结构。",
+      "kp": "prefer 的常用结构",
+      "chapter": "Unit 3 Could you please tell me where the restrooms are?",
+      "score": 12,
+      "level": "基础"
+    },
+    {
+      "id": "english_x_026",
+      "type": "judge",
+      "question": "I prefer to walk rather than taking a bus.",
+      "answer": "错误",
+      "analysis": "prefer to do sth. rather than do sth. 中 rather than 后接动词原形，应为 rather than take a bus，故说法错误。对应知识点：prefer 的常用结构。",
+      "kp": "prefer 的常用结构",
+      "chapter": "Unit 3 Could you please tell me where the restrooms are?",
+      "score": 16,
+      "level": "中等"
+    },
+    {
+      "id": "english_x_027",
+      "type": "choice",
+      "question": "She prefers ___ at home to ___ out on rainy days.",
+      "options": [
+        "A. stay; go",
+        "B. staying; going",
+        "C. to stay; go",
+        "D. staying; go"
+      ],
+      "answer": "B",
+      "analysis": "prefer doing sth. to doing sth. 中 to 是介词，前后都接动名词，故选 B。对应知识点：prefer 的常用结构。",
+      "kp": "prefer 的常用结构",
+      "chapter": "Unit 3 Could you please tell me where the restrooms are?",
+      "score": 20,
+      "level": "较难"
+    },
+    {
+      "id": "english_x_028",
+      "type": "fill",
+      "question": "He used to ___ (play) football after school.",
+      "options": [],
+      "answer": "play",
+      "analysis": "used to do sth. 表示“过去常常做某事（现在不做了）”，后接动词原形，故填 play。对应知识点：used to do sth.。",
+      "kp": "used to do sth.",
+      "chapter": "Unit 4 I used to be afraid of the dark.",
+      "score": 12,
+      "level": "基础"
+    },
+    {
+      "id": "english_x_029",
+      "type": "judge",
+      "question": "My sister didn't use to be afraid of the dark.",
+      "answer": "正确",
+      "analysis": "used to do 的否定式为 didn't use to do 或 used not to do，句子表达“我妹妹过去不怕黑”，说法正确。对应知识点：used to do sth.。",
+      "kp": "used to do sth.",
+      "chapter": "Unit 4 I used to be afraid of the dark.",
+      "score": 16,
+      "level": "中等"
+    },
+    {
+      "id": "english_x_030",
+      "type": "choice",
+      "question": "He ___ in the countryside, but now he ___ in the city.",
+      "options": [
+        "A. used to live; is used to living",
+        "B. is used to living; used to live",
+        "C. used to live; used to live",
+        "D. is used to living; is used to living"
+      ],
+      "answer": "A",
+      "analysis": "前半句“过去住在乡下”用 used to live（接原形）；后半句“现在习惯住在城市”用 is used to living（接动名词），故选 A。对应知识点：used to do sth.。",
+      "kp": "used to do sth.",
+      "chapter": "Unit 4 I used to be afraid of the dark.",
+      "score": 20,
+      "level": "较难"
+    },
+    {
+      "id": "english_x_031",
+      "type": "choice",
+      "question": "He is interested ___ math.",
+      "options": [
+        "A. at",
+        "B. in",
+        "C. on",
+        "D. with"
+      ],
+      "answer": "B",
+      "analysis": "be interested in 意为“对……感兴趣”，介词固定用 in，故选 B。对应知识点：be interested in 与 -ed/-ing 形容词。",
+      "kp": "be interested in 与 -ed/-ing 形容词",
+      "chapter": "Unit 4 I used to be afraid of the dark.",
+      "score": 12,
+      "level": "基础"
+    },
+    {
+      "id": "english_x_032",
+      "type": "judge",
+      "question": "The story is very interested, so we all like it.",
+      "answer": "错误",
+      "analysis": "物“令人感兴趣的”用 interesting；interested 主语通常是人（感到有趣的），应改为 The story is very interesting，故说法错误。对应知识点：be interested in 与 -ed/-ing 形容词。",
+      "kp": "be interested in 与 -ed/-ing 形容词",
+      "chapter": "Unit 4 I used to be afraid of the dark.",
+      "score": 16,
+      "level": "中等"
+    },
+    {
+      "id": "english_x_033",
+      "type": "choice",
+      "question": "The movie is ___ and I am ___ in it.",
+      "options": [
+        "A. interested; interesting",
+        "B. interesting; interested",
+        "C. interested; interested",
+        "D. interesting; interesting"
+      ],
+      "answer": "B",
+      "analysis": "第一空主语 The movie 是物，用 interesting（令人有趣的）；第二空主语 I 是人，用 interested，且 be interested in 是固定搭配，故选 B。对应知识点：be interested in 与 -ed/-ing 形容词。",
+      "kp": "be interested in 与 -ed/-ing 形容词",
+      "chapter": "Unit 4 I used to be afraid of the dark.",
+      "score": 20,
+      "level": "较难"
+    },
+    {
+      "id": "english_x_034",
+      "type": "choice",
+      "question": "Lily is a student, ___?",
+      "options": [
+        "A. is she",
+        "B. isn't she",
+        "C. does she",
+        "D. doesn't she"
+      ],
+      "answer": "B",
+      "analysis": "反意疑问句前肯后否，陈述部分谓语是 is，主语 Lily 用代词 she，附加问句用 isn't she，故选 B。对应知识点：反意疑问句。",
+      "kp": "反意疑问句",
+      "chapter": "Unit 4 I used to be afraid of the dark.",
+      "score": 12,
+      "level": "基础"
+    },
+    {
+      "id": "english_x_035",
+      "type": "judge",
+      "question": "He knows little English, does he?",
+      "answer": "正确",
+      "analysis": "陈述部分含 little（几乎不）表否定意义，附加问句须用肯定式 does he，说法正确。对应知识点：反意疑问句。",
+      "kp": "反意疑问句",
+      "chapter": "Unit 4 I used to be afraid of the dark.",
+      "score": 16,
+      "level": "中等"
+    },
+    {
+      "id": "english_x_036",
+      "type": "choice",
+      "question": "Your friend is unhappy, ___?",
+      "options": [
+        "A. is he",
+        "B. isn't he",
+        "C. does he",
+        "D. doesn't he"
+      ],
+      "answer": "B",
+      "analysis": "unhappy 含否定前缀 un-，但视为肯定意义，附加问句用否定式；陈述部分谓语是 is，故选 isn't he。对应知识点：反意疑问句。",
+      "kp": "反意疑问句",
+      "chapter": "Unit 4 I used to be afraid of the dark.",
+      "score": 20,
+      "level": "较难"
+    },
+    {
+      "id": "english_x_037",
+      "type": "choice",
+      "question": "The kite is made ___ paper.",
+      "options": [
+        "A. of",
+        "B. from",
+        "C. in",
+        "D. by"
+      ],
+      "answer": "A",
+      "analysis": "风筝由纸制成，能看出原材料，属于物理变化，用 be made of，故选 A。对应知识点：be made of/from/up of。",
+      "kp": "be made of/from/up of",
+      "chapter": "Unit 5 What are the shirts made of?",
+      "score": 12,
+      "level": "基础"
+    },
+    {
+      "id": "english_x_038",
+      "type": "judge",
+      "question": "The paper is made of wood.",
+      "answer": "错误",
+      "analysis": "纸由木头制成，成品中看不出原材料，属于化学变化，应该用 be made from，故说法错误。对应知识点：be made of/from/up of。",
+      "kp": "be made of/from/up of",
+      "chapter": "Unit 5 What are the shirts made of?",
+      "score": 16,
+      "level": "中等"
+    },
+    {
+      "id": "english_x_039",
+      "type": "choice",
+      "question": "The team is made up ___ ten players.",
+      "options": [
+        "A. of",
+        "B. from",
+        "C. in",
+        "D. by"
+      ],
+      "answer": "A",
+      "analysis": "be made up of 意为“由……组成”，是固定搭配，故选 A。对应知识点：be made of/from/up of。",
+      "kp": "be made of/from/up of",
+      "chapter": "Unit 5 What are the shirts made of?",
+      "score": 20,
+      "level": "较难"
+    },
+    {
+      "id": "english_x_040",
+      "type": "choice",
+      "question": "Tea ___ in Hangzhou.",
+      "options": [
+        "A. grow",
+        "B. grows",
+        "C. is grown",
+        "D. are grown"
+      ],
+      "answer": "C",
+      "analysis": "茶是被种植的，用一般现在时的被动语态 am/is/are + 过去分词；tea 是不可数名词，be 用 is，故选 C。对应知识点：一般现在时的被动语态。",
+      "kp": "一般现在时的被动语态",
+      "chapter": "Unit 5 What are the shirts made of?",
+      "score": 12,
+      "level": "基础"
+    },
+    {
+      "id": "english_x_041",
+      "type": "judge",
+      "question": "Chinese is spoken by many people in the world.",
+      "answer": "正确",
+      "analysis": "Chinese 是动作 speak 的承受者，“被许多人说”，用 is + 过去分词 spoken，被动结构正确。对应知识点：一般现在时的被动语态。",
+      "kp": "一般现在时的被动语态",
+      "chapter": "Unit 5 What are the shirts made of?",
+      "score": 16,
+      "level": "中等"
+    },
+    {
+      "id": "english_x_042",
+      "type": "choice",
+      "question": "These shirts ___ of cotton, and they ___ in China.",
+      "options": [
+        "A. are made; are made",
+        "B. are made; make",
+        "C. make; are made",
+        "D. made; are made"
+      ],
+      "answer": "A",
+      "analysis": "shirts 是动作 make 的承受者，两处都要用被动语态；主语是复数，be 用 are，故选 A。对应知识点：一般现在时的被动语态。",
+      "kp": "一般现在时的被动语态",
+      "chapter": "Unit 5 What are the shirts made of?",
+      "score": 20,
+      "level": "较难"
+    },
+    {
+      "id": "english_x_043",
+      "type": "fill",
+      "question": "It ___ that he was late for the train. (似乎)",
+      "options": [],
+      "answer": "seems",
+      "analysis": "It seems that + 从句意为“看起来似乎……”，it 是形式主语，故填 seems。对应知识点：It seems that... 句型。",
+      "kp": "It seems that... 句型",
+      "chapter": "Unit 5 What are the shirts made of?",
+      "score": 12,
+      "level": "基础"
+    },
+    {
+      "id": "english_x_044",
+      "type": "judge",
+      "question": "It seems that they know the answer.",
+      "answer": "正确",
+      "analysis": "It seems that + 从句是固定句型，it 作形式主语，从句用陈述语序，句子正确。对应知识点：It seems that... 句型。",
+      "kp": "It seems that... 句型",
+      "chapter": "Unit 5 What are the shirts made of?",
+      "score": 16,
+      "level": "中等"
+    },
+    {
+      "id": "english_x_045",
+      "type": "choice",
+      "question": "They seem ___ the way to the museum.",
+      "options": [
+        "A. find",
+        "B. to find",
+        "C. finding",
+        "D. found"
+      ],
+      "answer": "B",
+      "analysis": "It seems that they find the way. = They seem to find the way.，seem 后接不定式 to do，故选 B。对应知识点：It seems that... 句型。",
+      "kp": "It seems that... 句型",
+      "chapter": "Unit 5 What are the shirts made of?",
+      "score": 20,
+      "level": "较难"
+    },
+    {
+      "id": "english_x_046",
+      "type": "choice",
+      "question": "The telephone ___ by Bell in 1876.",
+      "options": [
+        "A. invents",
+        "B. invented",
+        "C. was invented",
+        "D. is invented"
+      ],
+      "answer": "C",
+      "analysis": "电话是被发明的，时间是 1876 年，用一般过去时的被动语态 was + 过去分词，故选 C。对应知识点：一般过去时的被动语态。",
+      "kp": "一般过去时的被动语态",
+      "chapter": "Unit 6 When was it invented?",
+      "score": 12,
+      "level": "基础"
+    },
+    {
+      "id": "english_x_047",
+      "type": "judge",
+      "question": "A lot of trees were plant here last year.",
+      "answer": "错误",
+      "analysis": "被动语态结构为 be + 过去分词，plant 的过去分词是 planted，应为 were planted，故说法错误。对应知识点：一般过去时的被动语态。",
+      "kp": "一般过去时的被动语态",
+      "chapter": "Unit 6 When was it invented?",
+      "score": 16,
+      "level": "中等"
+    },
+    {
+      "id": "english_x_048",
+      "type": "choice",
+      "question": "The work must ___ before Friday.",
+      "options": [
+        "A. finish",
+        "B. be finished",
+        "C. finished",
+        "D. is finished"
+      ],
+      "answer": "B",
+      "analysis": "含情态动词的被动语态结构为“情态动词 + be + 过去分词”，工作是被完成的，用 must be finished，故选 B。对应知识点：一般过去时的被动语态。",
+      "kp": "一般过去时的被动语态",
+      "chapter": "Unit 6 When was it invented?",
+      "score": 20,
+      "level": "较难"
+    },
+    {
+      "id": "english_x_049",
+      "type": "choice",
+      "question": "I met her ___ at the bus stop.",
+      "options": [
+        "A. by accident",
+        "B. by an accident",
+        "C. by accidents",
+        "D. on accident"
+      ],
+      "answer": "A",
+      "analysis": "by accident 意为“偶然地”，名词前不加冠词，是固定短语，故选 A。对应知识点：by accident 与 by mistake。",
+      "kp": "by accident 与 by mistake",
+      "chapter": "Unit 6 When was it invented?",
+      "score": 12,
+      "level": "基础"
+    },
+    {
+      "id": "english_x_050",
+      "type": "judge",
+      "question": "I took my brother's umbrella by mistake.",
+      "answer": "正确",
+      "analysis": "by mistake 意为“错误地”，名词前不加冠词，句子表示“我错拿了我哥哥的伞”，用法正确。对应知识点：by accident 与 by mistake。",
+      "kp": "by accident 与 by mistake",
+      "chapter": "Unit 6 When was it invented?",
+      "score": 16,
+      "level": "中等"
+    },
+    {
+      "id": "english_x_051",
+      "type": "choice",
+      "question": "I'm sorry I took your book ___; I thought it was mine.",
+      "options": [
+        "A. by accident",
+        "B. by mistake",
+        "C. by the way",
+        "D. by the time"
+      ],
+      "answer": "B",
+      "analysis": "“错拿了你的书”表示“错误地”，用 by mistake；by accident 意为“偶然地”，不符合句意，故选 B。对应知识点：by accident 与 by mistake。",
+      "kp": "by accident 与 by mistake",
+      "chapter": "Unit 6 When was it invented?",
+      "score": 20,
+      "level": "较难"
+    },
+    {
+      "id": "english_x_052",
+      "type": "fill",
+      "question": "I didn't go to bed ___ I finished my work. (直到)",
+      "options": [],
+      "answer": "until",
+      "analysis": "not...until... 意为“直到……才……”，主句已用否定 didn't，填 until。对应知识点：not...until... 句型。",
+      "kp": "not...until... 句型",
+      "chapter": "Unit 6 When was it invented?",
+      "score": 12,
+      "level": "基础"
+    },
+    {
+      "id": "english_x_053",
+      "type": "judge",
+      "question": "He didn't leave until the rain stopped.",
+      "answer": "正确",
+      "analysis": "not...until... 表示“直到……才……”，主句用否定式，until 后接从句，句子正确。对应知识点：not...until... 句型。",
+      "kp": "not...until... 句型",
+      "chapter": "Unit 6 When was it invented?",
+      "score": 16,
+      "level": "中等"
+    },
+    {
+      "id": "english_x_054",
+      "type": "choice",
+      "question": "The noise didn't stop ___ midnight.",
+      "options": [
+        "A. until",
+        "B. when",
+        "C. while",
+        "D. after"
+      ],
+      "answer": "A",
+      "analysis": "not...until... 中 until 后可接时间点，midnight 是时间点，意为“直到午夜噪音才停止”，故选 A。对应知识点：not...until... 句型。",
+      "kp": "not...until... 句型",
+      "chapter": "Unit 6 When was it invented?",
+      "score": 20,
+      "level": "较难"
+    },
+    {
+      "id": "english_x_055",
+      "type": "choice",
+      "question": "Teenagers should ___ to choose their own clothes.",
+      "options": [
+        "A. allow",
+        "B. be allowed",
+        "C. allowed",
+        "D. allowing"
+      ],
+      "answer": "B",
+      "analysis": "青少年是“被允许”选择衣服，should 后接 be + 过去分词构成被动语态，故选 B。对应知识点：should be allowed to do。",
+      "kp": "should be allowed to do",
+      "chapter": "Unit 7 Teenagers should be allowed to choose their own clothes.",
+      "score": 12,
+      "level": "基础"
+    },
+    {
+      "id": "english_x_056",
+      "type": "judge",
+      "question": "Sixteen-year-olds should be allowed drive.",
+      "answer": "错误",
+      "analysis": "be allowed 后接不定式 to do，应为 should be allowed to drive，故说法错误。对应知识点：should be allowed to do。",
+      "kp": "should be allowed to do",
+      "chapter": "Unit 7 Teenagers should be allowed to choose their own clothes.",
+      "score": 16,
+      "level": "中等"
+    },
+    {
+      "id": "english_x_057",
+      "type": "choice",
+      "question": "Our teacher allows us ___ questions in class.",
+      "options": [
+        "A. ask",
+        "B. to ask",
+        "C. asking",
+        "D. asked"
+      ],
+      "answer": "B",
+      "analysis": "allow sb. to do sth. 意为“允许某人做某事”，主动语态中 allow 后接不定式，与 be allowed to do 相对应，故选 B。对应知识点：should be allowed to do。",
+      "kp": "should be allowed to do",
+      "chapter": "Unit 7 Teenagers should be allowed to choose their own clothes.",
+      "score": 20,
+      "level": "较难"
+    },
+    {
+      "id": "english_x_058",
+      "type": "choice",
+      "question": "Please stop ___; the baby is sleeping.",
+      "options": [
+        "A. talk",
+        "B. to talk",
+        "C. talking",
+        "D. talked"
+      ],
+      "answer": "C",
+      "analysis": "stop doing sth. 意为“停止正在做的事”，这里指停止说话，故选 C。对应知识点：stop doing 与 stop to do。",
+      "kp": "stop doing 与 stop to do",
+      "chapter": "Unit 7 Teenagers should be allowed to choose their own clothes.",
+      "score": 12,
+      "level": "基础"
+    },
+    {
+      "id": "english_x_059",
+      "type": "judge",
+      "question": "He stopped to have a rest because he was tired.",
+      "answer": "正确",
+      "analysis": "stop to do sth. 表示“停下来去做另一件事”，句意为“他停下来去休息”，用法正确。对应知识点：stop doing 与 stop to do。",
+      "kp": "stop doing 与 stop to do",
+      "chapter": "Unit 7 Teenagers should be allowed to choose their own clothes.",
+      "score": 16,
+      "level": "中等"
+    },
+    {
+      "id": "english_x_060",
+      "type": "choice",
+      "question": "When the bell rang, the students stopped ___ and began ___ the classroom.",
+      "options": [
+        "A. talking; to clean",
+        "B. to talk; to clean",
+        "C. talking; clean",
+        "D. to talk; cleaning"
+      ],
+      "answer": "A",
+      "analysis": "铃响时学生“停止交谈”用 stop talking（停止正在做的事），然后“开始打扫”用 begin to clean；stop to talk 语义不通，clean 不能直接跟在 begin 后，故选 A。对应知识点：stop doing 与 stop to do。",
+      "kp": "stop doing 与 stop to do",
+      "chapter": "Unit 7 Teenagers should be allowed to choose their own clothes.",
+      "score": 20,
+      "level": "较难"
+    },
+    {
+      "id": "english_x_061",
+      "type": "choice",
+      "question": "It ___ me ten days to read the book.",
+      "options": [
+        "A. takes",
+        "B. spends",
+        "C. costs",
+        "D. pays"
+      ],
+      "answer": "A",
+      "analysis": "It takes sb. time to do sth. 意为“花费某人时间做某事”，主语是 it，故选 A。对应知识点：花费动词 take/spend/cost/pay。",
+      "kp": "花费动词 take/spend/cost/pay",
+      "chapter": "Unit 7 Teenagers should be allowed to choose their own clothes.",
+      "score": 12,
+      "level": "基础"
+    },
+    {
+      "id": "english_x_062",
+      "type": "judge",
+      "question": "I spent fifty yuan for the dictionary.",
+      "answer": "错误",
+      "analysis": "spend 的搭配是 sb. spend money on sth. 或 (in) doing sth.；“为某物付钱”用 sb. pay money for sth.，应为 I paid fifty yuan for the dictionary，故说法错误。对应知识点：花费动词 take/spend/cost/pay。",
+      "kp": "花费动词 take/spend/cost/pay",
+      "chapter": "Unit 7 Teenagers should be allowed to choose their own clothes.",
+      "score": 16,
+      "level": "中等"
+    },
+    {
+      "id": "english_x_063",
+      "type": "choice",
+      "question": "The new computer ___ him 5,000 yuan.",
+      "options": [
+        "A. spends",
+        "B. costs",
+        "C. pays",
+        "D. takes"
+      ],
+      "answer": "B",
+      "analysis": "sth. cost sb. money 意为“某物花费某人多少钱”，主语是物 The new computer，故选 B。对应知识点：花费动词 take/spend/cost/pay。",
+      "kp": "花费动词 take/spend/cost/pay",
+      "chapter": "Unit 7 Teenagers should be allowed to choose their own clothes.",
+      "score": 20,
+      "level": "较难"
+    },
+    {
+      "id": "english_x_064",
+      "type": "choice",
+      "question": "The book ___ be Tom's. His name is on it.",
+      "options": [
+        "A. can't",
+        "B. must",
+        "C. may",
+        "D. need"
+      ],
+      "answer": "B",
+      "analysis": "书上有 Tom 的名字，可作肯定推测“一定是”他的，用 must be，故选 B。对应知识点：情态动词表推测。",
+      "kp": "情态动词表推测",
+      "chapter": "Unit 8 It must belong to Carla.",
+      "score": 12,
+      "level": "基础"
+    },
+    {
+      "id": "english_x_065",
+      "type": "judge",
+      "question": "The man can't be Mr. Smith. He has gone to Beijing.",
+      "answer": "正确",
+      "analysis": "否定推测用 can't（不可能），“他去了北京”说明不可能是 Smith 先生，说法正确。对应知识点：情态动词表推测。",
+      "kp": "情态动词表推测",
+      "chapter": "Unit 8 It must belong to Carla.",
+      "score": 16,
+      "level": "中等"
+    },
+    {
+      "id": "english_x_066",
+      "type": "choice",
+      "question": "—Whose bag is this? —It ___ be Linda's or Mary's. I'm not sure.",
+      "options": [
+        "A. must",
+        "B. can't",
+        "C. might",
+        "D. need"
+      ],
+      "answer": "C",
+      "analysis": "“I'm not sure”表明是不太确定的推测，用 might（可能）；must 太肯定，can't 是否定推测，故选 C。对应知识点：情态动词表推测。",
+      "kp": "情态动词表推测",
+      "chapter": "Unit 8 It must belong to Carla.",
+      "score": 20,
+      "level": "较难"
+    },
+    {
+      "id": "english_x_067",
+      "type": "choice",
+      "question": "I did it ___ I liked it.",
+      "options": [
+        "A. because",
+        "B. because of",
+        "C. so",
+        "D. but"
+      ],
+      "answer": "A",
+      "analysis": "空后是完整句子 I liked it，用 because 引导原因状语从句，故选 A。对应知识点：because 与 because of。",
+      "kp": "because 与 because of",
+      "chapter": "Unit 8 It must belong to Carla.",
+      "score": 12,
+      "level": "基础"
+    },
+    {
+      "id": "english_x_068",
+      "type": "judge",
+      "question": "We had to stay at home because of the heavy rain.",
+      "answer": "正确",
+      "analysis": "because of 后接名词、代词或名词性短语，the heavy rain 是名词短语，用法正确。对应知识点：because 与 because of。",
+      "kp": "because 与 because of",
+      "chapter": "Unit 8 It must belong to Carla.",
+      "score": 16,
+      "level": "中等"
+    },
+    {
+      "id": "english_x_069",
+      "type": "choice",
+      "question": "___ the bad weather, we didn't go hiking.",
+      "options": [
+        "A. Because",
+        "B. Because of",
+        "C. So",
+        "D. As"
+      ],
+      "answer": "B",
+      "analysis": "the bad weather 是名词短语，前面用介词短语 because of；because 后必须接完整句子，故选 B。对应知识点：because 与 because of。",
+      "kp": "because 与 because of",
+      "chapter": "Unit 8 It must belong to Carla.",
+      "score": 20,
+      "level": "较难"
+    },
+    {
+      "id": "english_x_070",
+      "type": "choice",
+      "question": "I have ___ to tell you.",
+      "options": [
+        "A. important something",
+        "B. something important",
+        "C. important anything",
+        "D. anything important"
+      ],
+      "answer": "B",
+      "analysis": "形容词修饰 something 等不定代词时要后置；肯定句用 something，故为 something important，选 B。对应知识点：不定代词的形容词后置。",
+      "kp": "不定代词的形容词后置",
+      "chapter": "Unit 8 It must belong to Carla.",
+      "score": 12,
+      "level": "基础"
+    },
+    {
+      "id": "english_x_071",
+      "type": "judge",
+      "question": "There is nothing strange in the room.",
+      "answer": "正确",
+      "analysis": "形容词 strange 修饰不定代词 nothing 时后置，句子表达“房间里没什么奇怪的东西”，说法正确。对应知识点：不定代词的形容词后置。",
+      "kp": "不定代词的形容词后置",
+      "chapter": "Unit 8 It must belong to Carla.",
+      "score": 16,
+      "level": "中等"
+    },
+    {
+      "id": "english_x_072",
+      "type": "choice",
+      "question": "—Is there ___ in today's newspaper? —No, ___.",
+      "options": [
+        "A. anything special; nothing special",
+        "B. special anything; special nothing",
+        "C. something special; nothing special",
+        "D. anything special; special nothing"
+      ],
+      "answer": "A",
+      "analysis": "疑问句用 anything，形容词 special 后置；答语“没什么特别的”用 nothing special，形容词也后置，故选 A。对应知识点：不定代词的形容词后置。",
+      "kp": "不定代词的形容词后置",
+      "chapter": "Unit 8 It must belong to Carla.",
+      "score": 20,
+      "level": "较难"
+    },
+    {
+      "id": "english_x_073",
+      "type": "choice",
+      "question": "The old photo reminds me ___ my childhood.",
+      "options": [
+        "A. to",
+        "B. of",
+        "C. with",
+        "D. about"
+      ],
+      "answer": "B",
+      "analysis": "remind sb. of sth. 意为“使某人想起某事”，介词固定用 of，故选 B。对应知识点：remind sb. of sth.。",
+      "kp": "remind sb. of sth.",
+      "chapter": "Unit 9 I like music that I can dance to.",
+      "score": 12,
+      "level": "基础"
+    },
+    {
+      "id": "english_x_074",
+      "type": "judge",
+      "question": "This song reminds me of my happy school days.",
+      "answer": "正确",
+      "analysis": "reminds me of my happy school days 符合 remind sb. of sth. 固定搭配，句子正确。对应知识点：remind sb. of sth.。",
+      "kp": "remind sb. of sth.",
+      "chapter": "Unit 9 I like music that I can dance to.",
+      "score": 16,
+      "level": "中等"
+    },
+    {
+      "id": "english_x_075",
+      "type": "fill",
+      "question": "The song ___ me of my childhood. (使想起)",
+      "options": [],
+      "answer": "reminds",
+      "analysis": "“使某人想起某事”为 remind sb. of sth.，主语 The song 是第三人称单数，一般现在时用 reminds，故填 reminds。对应知识点：remind sb. of sth.。",
+      "kp": "remind sb. of sth.",
+      "chapter": "Unit 9 I like music that I can dance to.",
+      "score": 20,
+      "level": "较难"
+    },
+    {
+      "id": "english_x_076",
+      "type": "fill",
+      "question": "She likes dancing ___ the beautiful music. (随着)",
+      "options": [],
+      "answer": "to",
+      "analysis": "dance to sth. 意为“随着……跳舞”，介词用 to，不能用 with，故填 to。对应知识点：dance to 与 along with。",
+      "kp": "dance to 与 along with",
+      "chapter": "Unit 9 I like music that I can dance to.",
+      "score": 12,
+      "level": "基础"
+    },
+    {
+      "id": "english_x_077",
+      "type": "judge",
+      "question": "I will go along with you to the concert.",
+      "answer": "正确",
+      "analysis": "along with 意为“伴随，同……一道”，后接代词宾格 you，用法正确。对应知识点：dance to 与 along with。",
+      "kp": "dance to 与 along with",
+      "chapter": "Unit 9 I like music that I can dance to.",
+      "score": 16,
+      "level": "中等"
+    },
+    {
+      "id": "english_x_078",
+      "type": "choice",
+      "question": "—What kind of music do you like? —I like music that I can dance ___.",
+      "options": [
+        "A. with",
+        "B. to",
+        "C. along",
+        "D. for"
+      ],
+      "answer": "B",
+      "analysis": "dance to sth. 意为“随着……跳舞”，介词用 to 不能用 with；that 指代 music 作 dance to 的宾语，故选 B。对应知识点：dance to 与 along with。",
+      "kp": "dance to 与 along with",
+      "chapter": "Unit 9 I like music that I can dance to.",
+      "score": 20,
+      "level": "较难"
+    },
+    {
+      "id": "english_x_079",
+      "type": "choice",
+      "question": "The paintings are ___ in the museum.",
+      "options": [
+        "A. on display",
+        "B. in display",
+        "C. on the display",
+        "D. at display"
+      ],
+      "answer": "A",
+      "analysis": "on display 意为“展览、展出”，中间不加冠词，是固定短语，故选 A。对应知识点：be sure to do 与 on display。",
+      "kp": "be sure to do 与 on display",
+      "chapter": "Unit 9 I like music that I can dance to.",
+      "score": 12,
+      "level": "基础"
+    },
+    {
+      "id": "english_x_080",
+      "type": "judge",
+      "question": "It is sure to snow tomorrow.",
+      "answer": "正确",
+      "analysis": "be sure to do sth. 意为“一定做某事”，it 作形式主语，用法正确。对应知识点：be sure to do 与 on display。",
+      "kp": "be sure to do 与 on display",
+      "chapter": "Unit 9 I like music that I can dance to.",
+      "score": 16,
+      "level": "中等"
+    },
+    {
+      "id": "english_x_081",
+      "type": "choice",
+      "question": "The paintings ___ display are from a famous artist.",
+      "options": [
+        "A. on",
+        "B. in",
+        "C. at",
+        "D. with"
+      ],
+      "answer": "A",
+      "analysis": "on display 是固定短语，意为“展出”，此处作后置定语修饰 paintings，中间不加冠词，故选 A。对应知识点：be sure to do 与 on display。",
+      "kp": "be sure to do 与 on display",
+      "chapter": "Unit 9 I like music that I can dance to.",
+      "score": 20,
+      "level": "较难"
+    },
+    {
+      "id": "english_x_082",
+      "type": "choice",
+      "question": "We are supposed ___ hands when we meet for the first time.",
+      "options": [
+        "A. shake",
+        "B. shaking",
+        "C. to shake",
+        "D. shook"
+      ],
+      "answer": "C",
+      "analysis": "be supposed to do sth. 意为“应该做某事”，supposed 后接不定式，故选 C。对应知识点：be supposed to do。",
+      "kp": "be supposed to do",
+      "chapter": "Unit 10 You're supposed to shake hands.",
+      "score": 12,
+      "level": "基础"
+    },
+    {
+      "id": "english_x_083",
+      "type": "judge",
+      "question": "You should have asked what you were supposed to wear.",
+      "answer": "正确",
+      "analysis": "should have done 表示“本该做却没做”，含责备意味；were supposed to wear 用法正确，故说法正确。对应知识点：be supposed to do。",
+      "kp": "be supposed to do",
+      "chapter": "Unit 10 You're supposed to shake hands.",
+      "score": 16,
+      "level": "中等"
+    },
+    {
+      "id": "english_x_084",
+      "type": "choice",
+      "question": "You ___ arrive late. The meeting is very important.",
+      "options": [
+        "A. are supposed to",
+        "B. aren't supposed to",
+        "C. suppose to",
+        "D. don't suppose"
+      ],
+      "answer": "B",
+      "analysis": "“不应该迟到”用 be not supposed to do sth.，故选 B。对应知识点：be supposed to do。",
+      "kp": "be supposed to do",
+      "chapter": "Unit 10 You're supposed to shake hands.",
+      "score": 20,
+      "level": "较难"
+    },
+    {
+      "id": "english_x_085",
+      "type": "fill",
+      "question": "I am used to ___ (wash) clothes by myself.",
+      "options": [],
+      "answer": "washing",
+      "analysis": "be used to doing sth. 意为“习惯于做某事”，其中 to 是介词，后接动名词，故填 washing。对应知识点：be used to doing 辨析。",
+      "kp": "be used to doing 辨析",
+      "chapter": "Unit 10 You're supposed to shake hands.",
+      "score": 12,
+      "level": "基础"
+    },
+    {
+      "id": "english_x_086",
+      "type": "judge",
+      "question": "My father used to smoke, but he doesn't now.",
+      "answer": "正确",
+      "analysis": "used to do sth. 表示过去常常做某事（现在不做了），与 but he doesn't now 呼应，说法正确。对应知识点：be used to doing 辨析。",
+      "kp": "be used to doing 辨析",
+      "chapter": "Unit 10 You're supposed to shake hands.",
+      "score": 16,
+      "level": "中等"
+    },
+    {
+      "id": "english_x_087",
+      "type": "choice",
+      "question": "The knives ___ cut things.",
+      "options": [
+        "A. are used to",
+        "B. used to",
+        "C. are used for",
+        "D. use to"
+      ],
+      "answer": "A",
+      "analysis": "刀“被用来”切东西，用 be used to do sth.（后接动词原形 cut）；be used for 后须接动名词，故选 A。对应知识点：be used to doing 辨析。",
+      "kp": "be used to doing 辨析",
+      "chapter": "Unit 10 You're supposed to shake hands.",
+      "score": 20,
+      "level": "较难"
+    },
+    {
+      "id": "english_x_088",
+      "type": "choice",
+      "question": "We should be ___ for class.",
+      "options": [
+        "A. on time",
+        "B. in time",
+        "C. at time",
+        "D. for time"
+      ],
+      "answer": "A",
+      "analysis": "on time 意为“按时、准时”，be on time for class 表示“上课准时”，故选 A。对应知识点：after all 与 on time/in time。",
+      "kp": "after all 与 on time/in time",
+      "chapter": "Unit 10 You're supposed to shake hands.",
+      "score": 12,
+      "level": "基础"
+    },
+    {
+      "id": "english_x_089",
+      "type": "judge",
+      "question": "After all, he is only a child.",
+      "answer": "正确",
+      "analysis": "after all 意为“毕竟、终究”，常用于句首，句子正确。对应知识点：after all 与 on time/in time。",
+      "kp": "after all 与 on time/in time",
+      "chapter": "Unit 10 You're supposed to shake hands.",
+      "score": 16,
+      "level": "中等"
+    },
+    {
+      "id": "english_x_090",
+      "type": "choice",
+      "question": "The doctor came ___ to save the boy's life.",
+      "options": [
+        "A. on time",
+        "B. in time",
+        "C. at times",
+        "D. for time"
+      ],
+      "answer": "B",
+      "analysis": "in time 意为“及时”，强调来得及；on time 强调准时。这里指医生及时赶到救了男孩，故选 B。对应知识点：after all 与 on time/in time。",
+      "kp": "after all 与 on time/in time",
+      "chapter": "Unit 10 You're supposed to shake hands.",
+      "score": 20,
+      "level": "较难"
+    },
+    {
+      "id": "english_x_091",
+      "type": "choice",
+      "question": "The good news made us ___.",
+      "options": [
+        "A. happy",
+        "B. happily",
+        "C. happiness",
+        "D. to happy"
+      ],
+      "answer": "A",
+      "analysis": "make + 宾语 + 形容词，happy 作宾语补足语，表示“使我们高兴”，故选 A。对应知识点：make sb. + 形容词/动词原形。",
+      "kp": "make sb. + 形容词/动词原形",
+      "chapter": "Unit 11 Sad movies make me cry.",
+      "score": 12,
+      "level": "基础"
+    },
+    {
+      "id": "english_x_092",
+      "type": "judge",
+      "question": "My parents make me do my homework every day.",
+      "answer": "正确",
+      "analysis": "make sb. do sth. 中不定式不带 to，do 用动词原形，句子正确。对应知识点：make sb. + 形容词/动词原形。",
+      "kp": "make sb. + 形容词/动词原形",
+      "chapter": "Unit 11 Sad movies make me cry.",
+      "score": 16,
+      "level": "中等"
+    },
+    {
+      "id": "english_x_093",
+      "type": "choice",
+      "question": "She was made ___ hard when she was young.",
+      "options": [
+        "A. work",
+        "B. to work",
+        "C. working",
+        "D. worked"
+      ],
+      "answer": "B",
+      "analysis": "主动 make sb. do 不带 to，变为被动后必须加 to：be made to do sth.，故选 B。对应知识点：make sb. + 形容词/动词原形。",
+      "kp": "make sb. + 形容词/动词原形",
+      "chapter": "Unit 11 Sad movies make me cry.",
+      "score": 20,
+      "level": "较难"
+    },
+    {
+      "id": "english_x_094",
+      "type": "fill",
+      "question": "The more you read, the ___ you will learn. (多)",
+      "options": [],
+      "answer": "more",
+      "analysis": "the more..., the more... 意为“越……越……”，两个 the 后都接比较级，故填 more。对应知识点：the more..., the more...。",
+      "kp": "the more..., the more...",
+      "chapter": "Unit 11 Sad movies make me cry.",
+      "score": 12,
+      "level": "基础"
+    },
+    {
+      "id": "english_x_095",
+      "type": "judge",
+      "question": "The harder he works, the happier he feels.",
+      "answer": "正确",
+      "analysis": "the + 比较级..., the + 比较级... 表示“越……越……”，harder 和 happier 都是比较级，句子正确。对应知识点：the more..., the more...。",
+      "kp": "the more..., the more...",
+      "chapter": "Unit 11 Sad movies make me cry.",
+      "score": 16,
+      "level": "中等"
+    },
+    {
+      "id": "english_x_096",
+      "type": "choice",
+      "question": "___ you eat, ___ you will be.",
+      "options": [
+        "A. The more; the fatter",
+        "B. The much; the fat",
+        "C. More; fatter",
+        "D. The most; the fattest"
+      ],
+      "answer": "A",
+      "analysis": "“越吃越胖”用 the + 比较级..., the + 比较级...，两个 the 都不能省略，用 more 和 fatter，故选 A。对应知识点：the more..., the more...。",
+      "kp": "the more..., the more...",
+      "chapter": "Unit 11 Sad movies make me cry.",
+      "score": 20,
+      "level": "较难"
+    },
+    {
+      "id": "english_x_097",
+      "type": "fill",
+      "question": "I don't feel like ___ (eat) anything.",
+      "options": [],
+      "answer": "eating",
+      "analysis": "feel like doing sth. 意为“想要做某事”，like 后接动名词，故填 eating。对应知识点：feel like doing。",
+      "kp": "feel like doing",
+      "chapter": "Unit 11 Sad movies make me cry.",
+      "score": 12,
+      "level": "基础"
+    },
+    {
+      "id": "english_x_098",
+      "type": "judge",
+      "question": "I feel like to go for a walk after dinner.",
+      "answer": "错误",
+      "analysis": "feel like 后接动词 -ing，不能接 to do，应为 I feel like going for a walk，故说法错误。对应知识点：feel like doing。",
+      "kp": "feel like doing",
+      "chapter": "Unit 11 Sad movies make me cry.",
+      "score": 16,
+      "level": "中等"
+    },
+    {
+      "id": "english_x_099",
+      "type": "choice",
+      "question": "—I don't feel like ___. Let's eat out. —Good idea.",
+      "options": [
+        "A. cook",
+        "B. cooking",
+        "C. to cook",
+        "D. cooked"
+      ],
+      "answer": "B",
+      "analysis": "feel like doing sth. 后接动名词，cook 要变为 cooking，故选 B。对应知识点：feel like doing。",
+      "kp": "feel like doing",
+      "chapter": "Unit 11 Sad movies make me cry.",
+      "score": 20,
+      "level": "较难"
+    },
+    {
+      "id": "english_x_100",
+      "type": "choice",
+      "question": "By the time I got outside, the bus ___ already ___.",
+      "options": [
+        "A. has; left",
+        "B. had; left",
+        "C. was; leaving",
+        "D. will; leave"
+      ],
+      "answer": "B",
+      "analysis": "by the time 引导的从句用一般过去时，主句表示“过去的过去”用过去完成时 had + 过去分词，故选 B。对应知识点：by the time 与过去完成时。",
+      "kp": "by the time 与过去完成时",
+      "chapter": "Unit 12 Life is full of the unexpected.",
+      "score": 12,
+      "level": "基础"
+    },
+    {
+      "id": "english_x_101",
+      "type": "judge",
+      "question": "By the time I reached the station, the train had left.",
+      "answer": "正确",
+      "analysis": "by the time 从句用一般过去时 reached，主句用过去完成时 had left，表示“过去的过去”，说法正确。对应知识点：by the time 与过去完成时。",
+      "kp": "by the time 与过去完成时",
+      "chapter": "Unit 12 Life is full of the unexpected.",
+      "score": 16,
+      "level": "中等"
+    },
+    {
+      "id": "english_x_102",
+      "type": "choice",
+      "question": "When I got to the classroom, the teacher ___ the lesson already.",
+      "options": [
+        "A. starts",
+        "B. has started",
+        "C. had started",
+        "D. will start"
+      ],
+      "answer": "C",
+      "analysis": "“我到教室”是过去动作，“老师开始上课”发生在更早，表示“过去的过去”用过去完成时 had started，故选 C。对应知识点：by the time 与过去完成时。",
+      "kp": "by the time 与过去完成时",
+      "chapter": "Unit 12 Life is full of the unexpected.",
+      "score": 20,
+      "level": "较难"
+    },
+    {
+      "id": "english_x_103",
+      "type": "fill",
+      "question": "I ___ my book on the desk yesterday. (忘)",
+      "options": [],
+      "answer": "left",
+      "analysis": "表示“把某物忘在某处”且有具体地点 on the desk，要用 leave 的过去式 left。对应知识点：leave sth. 与 forget。",
+      "kp": "leave sth. 与 forget",
+      "chapter": "Unit 12 Life is full of the unexpected.",
+      "score": 12,
+      "level": "基础"
+    },
+    {
+      "id": "english_x_104",
+      "type": "judge",
+      "question": "I forgot my umbrella at home this morning.",
+      "answer": "错误",
+      "analysis": "有具体地点 at home 时应用 leave（left my umbrella at home）；forget 后不接具体地点，故说法错误。对应知识点：leave sth. 与 forget。",
+      "kp": "leave sth. 与 forget",
+      "chapter": "Unit 12 Life is full of the unexpected.",
+      "score": 16,
+      "level": "中等"
+    },
+    {
+      "id": "english_x_105",
+      "type": "choice",
+      "question": "—Why are you so worried? —I ___ my keys in the office.",
+      "options": [
+        "A. forgot",
+        "B. left",
+        "C. lose",
+        "D. missed"
+      ],
+      "answer": "B",
+      "analysis": "“把钥匙忘在办公室”有具体地点，用 leave 的过去式 left；forget 后不接地点，故选 B。对应知识点：leave sth. 与 forget。",
+      "kp": "leave sth. 与 forget",
+      "chapter": "Unit 12 Life is full of the unexpected.",
+      "score": 20,
+      "level": "较难"
+    },
+    {
+      "id": "english_x_106",
+      "type": "choice",
+      "question": "This book is ___ interesting ___ everyone wants to read it.",
+      "options": [
+        "A. too; to",
+        "B. so; that",
+        "C. such; that",
+        "D. very; that"
+      ],
+      "answer": "B",
+      "analysis": "so + 形容词 + that + 从句，表示“如此……以至于”，interesting 是形容词，故选 B。对应知识点：so...that... 句型。",
+      "kp": "so...that... 句型",
+      "chapter": "Unit 12 Life is full of the unexpected.",
+      "score": 12,
+      "level": "基础"
+    },
+    {
+      "id": "english_x_107",
+      "type": "judge",
+      "question": "The weather was so cold that we stayed at home.",
+      "answer": "正确",
+      "analysis": "so + 形容词 cold + that + 完整句子，结构正确。对应知识点：so...that... 句型。",
+      "kp": "so...that... 句型",
+      "chapter": "Unit 12 Life is full of the unexpected.",
+      "score": 16,
+      "level": "中等"
+    },
+    {
+      "id": "english_x_108",
+      "type": "choice",
+      "question": "He ran ___ fast ___ nobody could catch up with him.",
+      "options": [
+        "A. so; that",
+        "B. such; that",
+        "C. too; to",
+        "D. enough; to"
+      ],
+      "answer": "A",
+      "analysis": "fast 是副词，用 so + 副词 + that + 从句，表示“跑得如此快以至于没人追上”，故选 A。对应知识点：so...that... 句型。",
+      "kp": "so...that... 句型",
+      "chapter": "Unit 12 Life is full of the unexpected.",
+      "score": 20,
+      "level": "较难"
+    },
+    {
+      "id": "english_x_109",
+      "type": "choice",
+      "question": "We should take the bus ___ down air pollution.",
+      "options": [
+        "A. cut",
+        "B. to cut",
+        "C. cutting",
+        "D. cuts"
+      ],
+      "answer": "B",
+      "analysis": "动词不定式作目的状语，“为了减少空气污染”用 to cut down，故选 B。对应知识点：不定式作目的状语。",
+      "kp": "不定式作目的状语",
+      "chapter": "Unit 13 We're trying to save the earth!",
+      "score": 12,
+      "level": "基础"
+    },
+    {
+      "id": "english_x_110",
+      "type": "judge",
+      "question": "He got up early in order to catch the first bus.",
+      "answer": "正确",
+      "analysis": "in order to do sth. 意为“为了做某事”，作目的状语，句子正确。对应知识点：不定式作目的状语。",
+      "kp": "不定式作目的状语",
+      "chapter": "Unit 13 We're trying to save the earth!",
+      "score": 16,
+      "level": "中等"
+    },
+    {
+      "id": "english_x_111",
+      "type": "choice",
+      "question": "___ the environment, we should turn off the lights when we leave.",
+      "options": [
+        "A. Protect",
+        "B. To protect",
+        "C. Protecting",
+        "D. Protected"
+      ],
+      "answer": "B",
+      "analysis": "句首用不定式作目的状语，To protect the environment 意为“为了保护环境”，相当于 In order to protect the environment，故选 B。对应知识点：不定式作目的状语。",
+      "kp": "不定式作目的状语",
+      "chapter": "Unit 13 We're trying to save the earth!",
+      "score": 20,
+      "level": "较难"
+    },
+    {
+      "id": "english_x_112",
+      "type": "fill",
+      "question": "She not only plays well ___ also writes music. (而且)",
+      "options": [],
+      "answer": "but",
+      "analysis": "not only...but also... 意为“不仅……而且……”，连接两个并列谓语，故填 but。对应知识点：not only...but also...。",
+      "kp": "not only...but also...",
+      "chapter": "Unit 13 We're trying to save the earth!",
+      "score": 12,
+      "level": "基础"
+    },
+    {
+      "id": "english_x_113",
+      "type": "judge",
+      "question": "Not only you but also he have to leave.",
+      "answer": "错误",
+      "analysis": "not only...but also... 连接主语时谓语遵循就近原则，靠近 he，应用 has to leave，故说法错误。对应知识点：not only...but also...。",
+      "kp": "not only...but also...",
+      "chapter": "Unit 13 We're trying to save the earth!",
+      "score": 16,
+      "level": "中等"
+    },
+    {
+      "id": "english_x_114",
+      "type": "choice",
+      "question": "Not only the teacher but also the students ___ excited about the trip.",
+      "options": [
+        "A. is",
+        "B. are",
+        "C. was",
+        "D. has been"
+      ],
+      "answer": "B",
+      "analysis": "not only...but also... 连接主语时谓语与靠近的主语一致，靠近 the students（复数），用 are，故选 B。对应知识点：not only...but also...。",
+      "kp": "not only...but also...",
+      "chapter": "Unit 13 We're trying to save the earth!",
+      "score": 20,
+      "level": "较难"
+    },
+    {
+      "id": "english_x_115",
+      "type": "choice",
+      "question": "Don't ___ litter into the river.",
+      "options": [
+        "A. throw",
+        "B. throws",
+        "C. throwing",
+        "D. threw"
+      ],
+      "answer": "A",
+      "analysis": "throw litter into the river 意为“往河里扔垃圾”，Don't 后接动词原形，故选 A。对应知识点：环保短语归纳。",
+      "kp": "环保短语归纳",
+      "chapter": "Unit 13 We're trying to save the earth!",
+      "score": 12,
+      "level": "基础"
+    },
+    {
+      "id": "english_x_116",
+      "type": "judge",
+      "question": "Please turn it off when you leave the room.",
+      "answer": "正确",
+      "analysis": "turn off 的宾语是代词时必须放中间：turn it off，句子正确。对应知识点：环保短语归纳。",
+      "kp": "环保短语归纳",
+      "chapter": "Unit 13 We're trying to save the earth!",
+      "score": 16,
+      "level": "中等"
+    },
+    {
+      "id": "english_x_117",
+      "type": "choice",
+      "question": "Everyone should play a part ___ protecting the environment.",
+      "options": [
+        "A. in",
+        "B. on",
+        "C. at",
+        "D. for"
+      ],
+      "answer": "A",
+      "analysis": "play a part in (doing) sth. 意为“参与（做）某事”，介词固定用 in，故选 A。对应知识点：环保短语归纳。",
+      "kp": "环保短语归纳",
+      "chapter": "Unit 13 We're trying to save the earth!",
+      "score": 20,
+      "level": "较难"
+    },
+    {
+      "id": "english_x_118",
+      "type": "choice",
+      "question": "I'm looking forward to ___ you again.",
+      "options": [
+        "A. see",
+        "B. seeing",
+        "C. saw",
+        "D. sees"
+      ],
+      "answer": "B",
+      "analysis": "look forward to 中的 to 是介词，后接动名词 seeing，故选 B。对应知识点：look forward to doing。",
+      "kp": "look forward to doing",
+      "chapter": "Unit 14 I remember meeting all of you in Grade 7.",
+      "score": 12,
+      "level": "基础"
+    },
+    {
+      "id": "english_x_119",
+      "type": "judge",
+      "question": "We look forward to your reply.",
+      "answer": "正确",
+      "analysis": "look forward to 后接名词 your reply，其中 to 是介词，用法正确。对应知识点：look forward to doing。",
+      "kp": "look forward to doing",
+      "chapter": "Unit 14 I remember meeting all of you in Grade 7.",
+      "score": 16,
+      "level": "中等"
+    },
+    {
+      "id": "english_x_120",
+      "type": "fill",
+      "question": "I look forward to ___ from you soon. (hear)",
+      "options": [],
+      "answer": "hearing",
+      "analysis": "look forward to 中的 to 是介词，后接动名词，hear 变为 hearing，故填 hearing。对应知识点：look forward to doing。",
+      "kp": "look forward to doing",
+      "chapter": "Unit 14 I remember meeting all of you in Grade 7.",
+      "score": 20,
+      "level": "较难"
+    },
+    {
+      "id": "english_x_121",
+      "type": "fill",
+      "question": "___ who you are, you must obey the rules. (无论)",
+      "options": [],
+      "answer": "No matter",
+      "analysis": "no matter + 疑问词 = 疑问词 + ever，引导让步状语从句，“无论谁”用 No matter who，故填 No matter。对应知识点：no matter + 疑问词。",
+      "kp": "no matter + 疑问词",
+      "chapter": "Unit 14 I remember meeting all of you in Grade 7.",
+      "score": 12,
+      "level": "基础"
+    },
+    {
+      "id": "english_x_122",
+      "type": "judge",
+      "question": "No matter how hard he works, he can't make it.",
+      "answer": "正确",
+      "analysis": "no matter how + 形容词/副词引导让步状语从句，意为“无论多么……”，句子正确。对应知识点：no matter + 疑问词。",
+      "kp": "no matter + 疑问词",
+      "chapter": "Unit 14 I remember meeting all of you in Grade 7.",
+      "score": 16,
+      "level": "中等"
+    },
+    {
+      "id": "english_x_123",
+      "type": "choice",
+      "question": "___ difficult the task is, we will finish it on time.",
+      "options": [
+        "A. No matter what",
+        "B. No matter how",
+        "C. No matter who",
+        "D. No matter where"
+      ],
+      "answer": "B",
+      "analysis": "difficult 是形容词，用 no matter how + 形容词引导让步状语从句，意为“无论任务多难”，故选 B。对应知识点：no matter + 疑问词。",
+      "kp": "no matter + 疑问词",
+      "chapter": "Unit 14 I remember meeting all of you in Grade 7.",
+      "score": 20,
+      "level": "较难"
+    },
+    {
+      "id": "english_x_124",
+      "type": "choice",
+      "question": "They ___ to build a new bridge last month.",
+      "options": [
+        "A. set out",
+        "B. set about",
+        "C. set up",
+        "D. set off"
+      ],
+      "answer": "A",
+      "analysis": "set out to do sth. 意为“开始做某事”，后接不定式；set about 后接动名词，set up 意为“建立”，故选 A。对应知识点：set out 与 set off。",
+      "kp": "set out 与 set off",
+      "chapter": "Unit 14 I remember meeting all of you in Grade 7.",
+      "score": 12,
+      "level": "基础"
+    },
+    {
+      "id": "english_x_125",
+      "type": "judge",
+      "question": "We will set off early tomorrow morning.",
+      "answer": "正确",
+      "analysis": "set off 意为“动身、出发”，句子表达“明天一早动身”，用法正确。对应知识点：set out 与 set off。",
+      "kp": "set out 与 set off",
+      "chapter": "Unit 14 I remember meeting all of you in Grade 7.",
+      "score": 16,
+      "level": "中等"
+    },
+    {
+      "id": "english_x_126",
+      "type": "choice",
+      "question": "The company ___ a new school in the village last year.",
+      "options": [
+        "A. set out",
+        "B. set off",
+        "C. set up",
+        "D. set about"
+      ],
+      "answer": "C",
+      "analysis": "set up 意为“建立、设立”，符合“建立一所新学校”；set out（出发）、set off（动身）、set about（开始做）均不符合，故选 C。对应知识点：set out 与 set off。",
+      "kp": "set out 与 set off",
+      "chapter": "Unit 14 I remember meeting all of you in Grade 7.",
+      "score": 20,
+      "level": "较难"
+    }
+  ],
+  "exam": [
+    {
+      "id": "english_e01",
+      "type": "choice",
+      "question": "—How do you improve your English? —___ English movies every day.",
+      "options": [
+        "A. By watching",
+        "B. By watch",
+        "C. For watching",
+        "D. To watching"
+      ],
+      "answer": "A",
+      "analysis": "回答“通过看英语电影”，用 by + 动名词表方式，故选 A。对应知识点：by doing 表方式。",
+      "kp": "by doing 表方式",
+      "chapter": "Unit 1",
+      "score": 2.5,
+      "level": "基础"
+    },
+    {
+      "id": "english_e02",
+      "type": "fill",
+      "question": "What about ___ (read) aloud to practice your pronunciation?",
+      "options": [],
+      "answer": "reading",
+      "analysis": "What about + 动名词，是提建议句型，about 是介词，故填 reading。对应知识点：提建议的常用句型。",
+      "kp": "提建议的常用句型",
+      "chapter": "Unit 1",
+      "score": 2.5,
+      "level": "中等"
+    },
+    {
+      "id": "english_e03",
+      "type": "choice",
+      "question": "___ fine weather it is today!",
+      "options": [
+        "A. What",
+        "B. What a",
+        "C. How",
+        "D. How a"
+      ],
+      "answer": "A",
+      "analysis": "weather 是不可数名词，用 What + adj. + 不可数名词 + 主语 + 谓语，故选 A。对应知识点：What/How 感叹句。",
+      "kp": "What/How 感叹句",
+      "chapter": "Unit 2",
+      "score": 2.5,
+      "level": "基础"
+    },
+    {
+      "id": "english_e04",
+      "type": "choice",
+      "question": "I didn't know ___ at that time.",
+      "options": [
+        "A. whether she was singing",
+        "B. whether was she singing",
+        "C. if was she singing",
+        "D. that was she singing"
+      ],
+      "answer": "A",
+      "analysis": "宾语从句必须用陈述句语序，且主句为过去时从句用过去进行时，只有 A 正确。对应知识点：宾语从句三要素。",
+      "kp": "宾语从句三要素",
+      "chapter": "Unit 2",
+      "score": 2.5,
+      "level": "中等"
+    },
+    {
+      "id": "english_e05",
+      "type": "choice",
+      "question": "The bank is ___ the post office and the library.",
+      "options": [
+        "A. among",
+        "B. between",
+        "C. in",
+        "D. on"
+      ],
+      "answer": "B",
+      "analysis": "between...and... 表示“在……和……之间”，用于两者之间，故选 B。对应知识点：问路与指路用语。",
+      "kp": "问路与指路用语",
+      "chapter": "Unit 3",
+      "score": 2.5,
+      "level": "基础"
+    },
+    {
+      "id": "english_e06",
+      "type": "fill",
+      "question": "I can't decide when ___ (leave) for Beijing. Please help me.",
+      "options": [],
+      "answer": "to leave",
+      "analysis": "“疑问词 when + 动词不定式”作宾语，相当于 when I should leave，故填 to leave。对应知识点：疑问词+动词不定式。",
+      "kp": "疑问词+动词不定式",
+      "chapter": "Unit 3",
+      "score": 2.5,
+      "level": "中等"
+    },
+    {
+      "id": "english_e07",
+      "type": "choice",
+      "question": "My father ___ smoke, but he gave it up last year.",
+      "options": [
+        "A. used to",
+        "B. is used to",
+        "C. was used for",
+        "D. uses to"
+      ],
+      "answer": "A",
+      "analysis": "used to do sth. 表示过去常常吸烟，与 but he gave it up（已戒掉）呼应，故选 A。对应知识点：used to do sth.。",
+      "kp": "used to do sth.",
+      "chapter": "Unit 4",
+      "score": 2.5,
+      "level": "基础"
+    },
+    {
+      "id": "english_e08",
+      "type": "judge",
+      "question": "反意疑问句 “He knows little English, does he?” 的附加问句使用正确。",
+      "options": [],
+      "answer": "正确",
+      "analysis": "陈述部分含 little 表否定意义，附加问句须用肯定式 does he，故说法正确。对应知识点：反意疑问句。",
+      "kp": "反意疑问句",
+      "chapter": "Unit 4",
+      "score": 2.5,
+      "level": "中等"
+    },
+    {
+      "id": "english_e09",
+      "type": "choice",
+      "question": "This skirt is made ___ silk.",
+      "options": [
+        "A. of",
+        "B. from",
+        "C. in",
+        "D. by"
+      ],
+      "answer": "A",
+      "analysis": "裙子由丝绸制成，能看出原材料，属于物理变化，用 be made of，故选 A。对应知识点：be made of/from/up of。",
+      "kp": "be made of/from/up of",
+      "chapter": "Unit 5",
+      "score": 2.5,
+      "level": "基础"
+    },
+    {
+      "id": "english_e10",
+      "type": "choice",
+      "question": "Tea ___ in Hangzhou and sold all over the world.",
+      "options": [
+        "A. grows",
+        "B. is grown",
+        "C. grew",
+        "D. was grown"
+      ],
+      "answer": "B",
+      "analysis": "茶是被种植的，陈述一般性事实，用一般现在时的被动语态 is grown，故选 B。对应知识点：一般现在时的被动语态。",
+      "kp": "一般现在时的被动语态",
+      "chapter": "Unit 5",
+      "score": 2.5,
+      "level": "中等"
+    },
+    {
+      "id": "english_e11",
+      "type": "choice",
+      "question": "The telephone ___ by Bell in 1876.",
+      "options": [
+        "A. invents",
+        "B. invented",
+        "C. was invented",
+        "D. is invented"
+      ],
+      "answer": "C",
+      "analysis": "电话是被发明的，时间为 1876 年，用一般过去时的被动语态 was invented，故选 C。对应知识点：一般过去时的被动语态。",
+      "kp": "一般过去时的被动语态",
+      "chapter": "Unit 6",
+      "score": 2.5,
+      "level": "基础"
+    },
+    {
+      "id": "english_e12",
+      "type": "fill",
+      "question": "I didn't go to bed ___ I finished all my homework. (直到)",
+      "options": [],
+      "answer": "until",
+      "analysis": "not...until... 意为“直到……才……”，主句已否定，填 until。对应知识点：not...until... 句型。",
+      "kp": "not...until... 句型",
+      "chapter": "Unit 6",
+      "score": 2.5,
+      "level": "中等"
+    },
+    {
+      "id": "english_e13",
+      "type": "choice",
+      "question": "Sixteen-year-olds should not be ___ to drive a car.",
+      "options": [
+        "A. allow",
+        "B. allowed",
+        "C. allowing",
+        "D. allows"
+      ],
+      "answer": "B",
+      "analysis": "be allowed to do sth. 被允许做某事，should be 后接过去分词构成被动，故选 B。对应知识点：should be allowed to do。",
+      "kp": "should be allowed to do",
+      "chapter": "Unit 7",
+      "score": 2.5,
+      "level": "基础"
+    },
+    {
+      "id": "english_e14",
+      "type": "choice",
+      "question": "He stopped ___ a rest because he was too tired.",
+      "options": [
+        "A. have",
+        "B. to have",
+        "C. having",
+        "D. had"
+      ],
+      "answer": "B",
+      "analysis": "stop to do sth. 表示停下来去做另一件事；这里指停下来去休息，故选 B。对应知识点：stop doing 与 stop to do。",
+      "kp": "stop doing 与 stop to do",
+      "chapter": "Unit 7",
+      "score": 2.5,
+      "level": "中等"
+    },
+    {
+      "id": "english_e15",
+      "type": "choice",
+      "question": "The book ___ be Lucy's. Her name is on the cover.",
+      "options": [
+        "A. can",
+        "B. must",
+        "C. can't",
+        "D. need"
+      ],
+      "answer": "B",
+      "analysis": "由“书上有她的名字”可肯定推测书一定是 Lucy 的，用 must，故选 B。对应知识点：情态动词表推测。",
+      "kp": "情态动词表推测",
+      "chapter": "Unit 8",
+      "score": 2.5,
+      "level": "基础"
+    },
+    {
+      "id": "english_e16",
+      "type": "judge",
+      "question": "because of 后面可以接一个完整的句子。",
+      "options": [],
+      "answer": "错误",
+      "analysis": "because of 是介词短语，后接名词、代词或名词性短语；接完整句子要用 because，故说法错误。对应知识点：because 与 because of。",
+      "kp": "because 与 because of",
+      "chapter": "Unit 8",
+      "score": 2.5,
+      "level": "中等"
+    },
+    {
+      "id": "english_e17",
+      "type": "choice",
+      "question": "—What does the song remind you of? —It reminds me ___ my school days.",
+      "options": [
+        "A. to",
+        "B. of",
+        "C. about",
+        "D. at"
+      ],
+      "answer": "B",
+      "analysis": "remind sb. of sth. 使某人想起某事，介词固定用 of，故选 B。对应知识点：remind sb. of sth.。",
+      "kp": "remind sb. of sth.",
+      "chapter": "Unit 9",
+      "score": 2.5,
+      "level": "基础"
+    },
+    {
+      "id": "english_e18",
+      "type": "fill",
+      "question": "She likes dancing ___ the beautiful music. (随着)",
+      "options": [],
+      "answer": "to",
+      "analysis": "dance to sth. 随着……跳舞，介词用 to，故填 to。对应知识点：dance to 与 along with。",
+      "kp": "dance to 与 along with",
+      "chapter": "Unit 9",
+      "score": 2.5,
+      "level": "中等"
+    },
+    {
+      "id": "english_e19",
+      "type": "choice",
+      "question": "In China, you're supposed ___ hands when you meet someone for the first time.",
+      "options": [
+        "A. shake",
+        "B. to shake",
+        "C. shaking",
+        "D. shook"
+      ],
+      "answer": "B",
+      "analysis": "be supposed to do sth. 应该做某事，supposed 后接不定式，故选 B。对应知识点：be supposed to do。",
+      "kp": "be supposed to do",
+      "chapter": "Unit 10",
+      "score": 2.5,
+      "level": "基础"
+    },
+    {
+      "id": "english_e20",
+      "type": "choice",
+      "question": "I ___ getting up early now, though I ___ stay up late last year.",
+      "options": [
+        "A. used to; am used to",
+        "B. am used to; used to",
+        "C. am used to; used for",
+        "D. used to; used to"
+      ],
+      "answer": "B",
+      "analysis": "be used to doing 习惯于做（后接 -ing）；used to do 过去常常（后接原形）。now 对应前者，last year 对应后者，故选 B。对应知识点：be used to doing 辨析。",
+      "kp": "be used to doing 辨析",
+      "chapter": "Unit 10",
+      "score": 2.5,
+      "level": "中等"
+    },
+    {
+      "id": "english_e21",
+      "type": "choice",
+      "question": "Loud music makes me ___.",
+      "options": [
+        "A. nervous",
+        "B. nervously",
+        "C. nervousness",
+        "D. to nervous"
+      ],
+      "answer": "A",
+      "analysis": "make + 宾语 + 形容词，nervous 是形容词作宾语补足语，故选 A。对应知识点：make sb. + 形容词/动词原形。",
+      "kp": "make sb. + 形容词/动词原形",
+      "chapter": "Unit 11",
+      "score": 2.5,
+      "level": "基础"
+    },
+    {
+      "id": "english_e22",
+      "type": "fill",
+      "question": "I don't feel like ___ (cook) tonight. Let's eat out.",
+      "options": [],
+      "answer": "cooking",
+      "analysis": "feel like doing sth. 想要做某事，like 后接动名词，故填 cooking。对应知识点：feel like doing。",
+      "kp": "feel like doing",
+      "chapter": "Unit 11",
+      "score": 2.5,
+      "level": "中等"
+    },
+    {
+      "id": "english_e23",
+      "type": "choice",
+      "question": "By the time I got to the station, the train ___.",
+      "options": [
+        "A. leaves",
+        "B. has left",
+        "C. had left",
+        "D. left"
+      ],
+      "answer": "C",
+      "analysis": "by the time 从句为一般过去时，主句动作发生在更早，用过去完成时 had left，故选 C。对应知识点：by the time 与过去完成时。",
+      "kp": "by the time 与过去完成时",
+      "chapter": "Unit 12",
+      "score": 2.5,
+      "level": "基础"
+    },
+    {
+      "id": "english_e24",
+      "type": "fill",
+      "question": "I ___ my umbrella at home this morning, so I got wet. (忘)",
+      "options": [],
+      "answer": "left",
+      "analysis": "表示“把某物忘在某处”且有具体地点 at home，要用 leave 的过去式 left。对应知识点：leave sth. 与 forget。",
+      "kp": "leave sth. 与 forget",
+      "chapter": "Unit 12",
+      "score": 2.5,
+      "level": "中等"
+    },
+    {
+      "id": "english_e25",
+      "type": "choice",
+      "question": "We should take action ___ the earth.",
+      "options": [
+        "A. save",
+        "B. to save",
+        "C. saving",
+        "D. saved"
+      ],
+      "answer": "B",
+      "analysis": "动词不定式作目的状语，“采取行动是为了拯救地球”，用 to save，故选 B。对应知识点：不定式作目的状语。",
+      "kp": "不定式作目的状语",
+      "chapter": "Unit 13",
+      "score": 2.5,
+      "level": "基础"
+    },
+    {
+      "id": "english_e26",
+      "type": "choice",
+      "question": "Not only the students but also the teacher ___ the film.",
+      "options": [
+        "A. like",
+        "B. likes",
+        "C. liking",
+        "D. to like"
+      ],
+      "answer": "B",
+      "analysis": "not only...but also... 连接主语时谓语遵循就近原则，靠近 the teacher（第三人称单数），用 likes，故选 B。对应知识点：not only...but also...。",
+      "kp": "not only...but also...",
+      "chapter": "Unit 13",
+      "score": 2.5,
+      "level": "中等"
+    },
+    {
+      "id": "english_e27",
+      "type": "choice",
+      "question": "I'm looking forward to ___ you again.",
+      "options": [
+        "A. see",
+        "B. seeing",
+        "C. saw",
+        "D. sees"
+      ],
+      "answer": "B",
+      "analysis": "look forward to 中的 to 是介词，后接动名词，用 seeing，故选 B。对应知识点：look forward to doing。",
+      "kp": "look forward to doing",
+      "chapter": "Unit 14",
+      "score": 2.5,
+      "level": "基础"
+    },
+    {
+      "id": "english_e28",
+      "type": "fill",
+      "question": "___ who you are, you must obey the rules. (无论)",
+      "options": [],
+      "answer": "No matter",
+      "analysis": "“无论谁”用 No matter who，等于 whoever，引导让步状语从句，空格处填 No matter。对应知识点：no matter + 疑问词。",
+      "kp": "no matter + 疑问词",
+      "chapter": "Unit 14",
+      "score": 2.5,
+      "level": "中等"
+    },
+    {
+      "id": "english_e29",
+      "type": "choice",
+      "question": "The box is ___ heavy for the little boy ___ carry.",
+      "options": [
+        "A. too; to",
+        "B. so; that",
+        "C. such; to",
+        "D. very; to"
+      ],
+      "answer": "A",
+      "analysis": "too + adj. + to do 表示“太……而不能”，句意为箱子太重小孩搬不动，故选 A。对应知识点：too...to... 结构。",
+      "kp": "too...to... 结构",
+      "chapter": "Unit 1",
+      "score": 2.5,
+      "level": "基础"
+    },
+    {
+      "id": "english_e30",
+      "type": "choice",
+      "question": "English ___ by many people around the world.",
+      "options": [
+        "A. speaks",
+        "B. is spoken",
+        "C. spoke",
+        "D. was spoken"
+      ],
+      "answer": "B",
+      "analysis": "英语是被说的，陈述客观事实用一般现在时的被动语态 is spoken，故选 B。对应知识点：一般现在时的被动语态。",
+      "kp": "一般现在时的被动语态",
+      "chapter": "Unit 5",
+      "score": 2.5,
+      "level": "基础"
+    },
+    {
+      "id": "english_e31",
+      "type": "choice",
+      "question": "We had to stay at home ___ the heavy rain.",
+      "options": [
+        "A. because",
+        "B. because of",
+        "C. so",
+        "D. as"
+      ],
+      "answer": "B",
+      "analysis": "the heavy rain 是名词短语，前面用介词短语 because of；because 后须接句子，故选 B。对应知识点：because 与 because of。",
+      "kp": "because 与 because of",
+      "chapter": "Unit 8",
+      "score": 2.5,
+      "level": "中等"
+    },
+    {
+      "id": "english_e32",
+      "type": "choice",
+      "question": "She not only sings well but also ___ her own music.",
+      "options": [
+        "A. write",
+        "B. writes",
+        "C. writing",
+        "D. wrote"
+      ],
+      "answer": "B",
+      "analysis": "not only...but also... 连接两个并列谓语，前面 sings 是一般现在时第三人称单数，后面也用 writes，故选 B。对应知识点：not only...but also...。",
+      "kp": "not only...but also...",
+      "chapter": "Unit 13",
+      "score": 2.5,
+      "level": "中等"
+    },
+    {
+      "id": "english_e33",
+      "type": "choice",
+      "question": "“How beautiful a girl she is!” 与下面哪一句意思相同？",
+      "options": [
+        "A. What a beautiful girl she is!",
+        "B. What beautiful girl she is!",
+        "C. How a beautiful girl she is!",
+        "D. What beautiful girls she is!"
+      ],
+      "answer": "A",
+      "analysis": "How + adj. + a/an + 单数名词 = What + a/an + adj. + 单数名词，故选 A。对应知识点：What/How 感叹句。",
+      "kp": "What/How 感叹句",
+      "chapter": "Unit 2",
+      "score": 2.5,
+      "level": "较难"
+    },
+    {
+      "id": "english_e34",
+      "type": "choice",
+      "question": "Your father is unhappy, ___?",
+      "options": [
+        "A. is he",
+        "B. isn't he",
+        "C. does he",
+        "D. doesn't he"
+      ],
+      "answer": "B",
+      "analysis": "unhappy 含否定前缀但视为肯定意义，附加问句用否定形式 isn't he；前句谓语是 is，故选 B。对应知识点：反意疑问句。",
+      "kp": "反意疑问句",
+      "chapter": "Unit 4",
+      "score": 2.5,
+      "level": "较难"
+    },
+    {
+      "id": "english_e35",
+      "type": "choice",
+      "question": "He didn't realize his mistake ___ his teacher pointed it out.",
+      "options": [
+        "A. when",
+        "B. until",
+        "C. after",
+        "D. since"
+      ],
+      "answer": "B",
+      "analysis": "not...until... 直到……才……，句意为“直到老师指出他才意识到错误”，故选 B。对应知识点：not...until... 句型。",
+      "kp": "not...until... 句型",
+      "chapter": "Unit 6",
+      "score": 2.5,
+      "level": "较难"
+    },
+    {
+      "id": "english_e36",
+      "type": "choice",
+      "question": "—How much did you ___ for the dictionary? —Fifty yuan.",
+      "options": [
+        "A. spend",
+        "B. cost",
+        "C. pay",
+        "D. take"
+      ],
+      "answer": "C",
+      "analysis": "sb. pay money for sth. 某人为某物付钱，主语是人且与 for 搭配，故选 C。对应知识点：花费动词 take/spend/cost/pay。",
+      "kp": "花费动词 take/spend/cost/pay",
+      "chapter": "Unit 7",
+      "score": 2.5,
+      "level": "较难"
+    },
+    {
+      "id": "english_e37",
+      "type": "choice",
+      "question": "The knives are used ___ things.",
+      "options": [
+        "A. cut",
+        "B. to cut",
+        "C. cutting",
+        "D. cuted"
+      ],
+      "answer": "B",
+      "analysis": "be used to do sth. 被用来做某事，后接动词原形不定式，故选 B；注意与 be used to doing（习惯于做）区分。对应知识点：be used to doing 辨析。",
+      "kp": "be used to doing 辨析",
+      "chapter": "Unit 10",
+      "score": 2.5,
+      "level": "较难"
+    },
+    {
+      "id": "english_e38",
+      "type": "choice",
+      "question": "The problem was ___ difficult ___ nobody could work it out.",
+      "options": [
+        "A. too; to",
+        "B. so; that",
+        "C. such; that",
+        "D. very; that"
+      ],
+      "answer": "B",
+      "analysis": "so + adj. + that 从句 表示“如此……以至于”，difficult 是形容词，用 so...that，故选 B。对应知识点：so...that... 句型。",
+      "kp": "so...that... 句型",
+      "chapter": "Unit 12",
+      "score": 2.5,
+      "level": "较难"
+    },
+    {
+      "id": "english_e39",
+      "type": "choice",
+      "question": "___ hard he works, he can't finish the work in time.",
+      "options": [
+        "A. No matter what",
+        "B. No matter how",
+        "C. No matter who",
+        "D. No matter where"
+      ],
+      "answer": "B",
+      "analysis": "hard 是副词，no matter how + adj./adv. 表示“无论多么……”，故选 B。对应知识点：no matter + 疑问词。",
+      "kp": "no matter + 疑问词",
+      "chapter": "Unit 14",
+      "score": 2.5,
+      "level": "较难"
+    },
+    {
+      "id": "english_e40",
+      "type": "choice",
+      "question": "I prefer ___ to ___ on Sundays.",
+      "options": [
+        "A. walk; sit",
+        "B. walking; sitting",
+        "C. to walk; sit",
+        "D. walking; sit"
+      ],
+      "answer": "B",
+      "analysis": "prefer doing sth. to doing sth. 宁愿做某事而不愿做另一件事，to 是介词，两边都用动名词，故选 B。对应知识点：prefer 的常用结构。",
+      "kp": "prefer 的常用结构",
+      "chapter": "Unit 3",
+      "score": 2.5,
+      "level": "较难"
+    }
+  ]
+}
