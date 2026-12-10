@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<!--
+  @author guozhian
+  @email  guo.zhian@163.com
+-->
+<meta name="author" content="guozhian (guo.zhian@163.com)">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>知识点详情 · 九上期末复习</title>
+<link rel="stylesheet" href="css/style.css">
+<style>
+  .detail-wrap { max-width: 920px; margin: 0 auto; padding: 26px 20px 70px; }
+  .crumb { color: var(--muted); font-size: 13px; margin-bottom: 14px; }
+  .crumb a { color: var(--primary); }
+  .detail-title { font-size: 26px; font-weight: 800; margin-bottom: 10px; line-height: 1.4; }
+  .detail-chapter { display: inline-block; background: var(--primary-light); color: var(--primary-dark); padding: 3px 12px; border-radius: 999px; font-size: 12px; font-weight: 600; margin-bottom: 18px; }
+  .detail-card { background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow); padding: 22px; margin-bottom: 16px; }
+  .detail-card h3 { font-size: 16px; margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
+  .detail-text { font-size: 15px; line-height: 1.9; white-space: pre-wrap; }
+  .tip-box { background: var(--amber-light); border-left: 4px solid var(--amber); padding: 12px 16px; border-radius: 8px; font-size: 14px; color: #92400e; margin-top: 14px; }
+  .formula-box { background: var(--primary-light); border: 1px solid #c7d2fe; border-radius: 10px; padding: 10px 16px; font-family: "Times New Roman", "Cambria Math", serif; font-size: 18px; color: var(--primary-dark); margin-bottom: 8px; line-height: 1.7; }
+  .key-point { background: var(--primary-light); border-left: 4px solid var(--primary); border-radius: 8px; padding: 9px 14px; font-size: 14.5px; line-height: 1.8; margin-bottom: 8px; color: var(--primary-dark); }
+  .ref-img { width: 100%; border: 1px solid var(--border); border-radius: 10px; cursor: zoom-in; display: block; background: #fff; }
+  .zoom-btn { border: 1px solid var(--primary); background: var(--primary-light); color: var(--primary-dark); border-radius: 8px; padding: 7px 15px; font-size: 13px; font-weight: 600; }
+  .zoom-btn:hover { background: var(--primary); color: #fff; }
+  .img-note { font-size: 12px; color: var(--muted); margin-top: 8px; }
+  .practice-item { border-top: 1px solid var(--border); padding: 12px 0; }
+  .practice-item:first-of-type { border-top: 0; }
+  .practice-q { font-size: 14px; font-weight: 600; margin-bottom: 8px; line-height: 1.7; }
+  .practice-a { font-size: 13px; color: var(--green); margin-top: 8px; display: none; line-height: 1.8; }
+  .practice-a.show { display: block; }
+  .mini-btn { font-size: 12px; padding: 4px 12px; border: 1px solid var(--border); background: var(--card); border-radius: 6px; color: var(--primary); }
+  .img-modal { position: fixed; inset: 0; background: rgba(17,24,39,.9); z-index: 300; display: flex; align-items: center; justify-content: center; padding: 20px; }
+  .img-modal img { max-width: 100%; max-height: 90vh; object-fit: contain; }
+  .img-modal .close { position: absolute; top: 20px; right: 24px; color: #fff; background: rgba(255,255,255,.2); border: 0; border-radius: 8px; width: 36px; height: 36px; font-size: 18px; }
+  .badge-cleared { background: var(--green-light); color: var(--green); border-radius: 999px; padding: 4px 14px; font-size: 13px; font-weight: 600; vertical-align: middle; }
+  .kp-link { color: var(--primary); }
+</style>
+</head>
+<body>
+<header class="topbar"><div class="topbar-inner">
+  <a class="brand" href="index.html"><span class="ico">🎓</span><span>九上期末复习<small>知识点详情</small></span></a>
+  <span class="spacer"></span>
+  <a class="home-link" id="backLink" href="math.html">← 返回科目</a>
+</div>
+<div class="author-bar"><span>作者：<b>guozhian</b></span><span class="author-sep">|</span><span>邮箱：<a href="mailto:guo.zhian@163.com">guo.zhian@163.com</a></span></div>
+</header>
+<div class="detail-wrap" id="app"><div class="card muted">加载中…</div></div>
+<script src="data/detail.js"></script>
+<script src="js/detail.js"></script>
+</body>
+</html>

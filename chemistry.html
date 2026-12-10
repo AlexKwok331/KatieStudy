@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<!--
+  @author guozhian
+  @email  guo.zhian@163.com
+-->
+<meta name="author" content="guozhian (guo.zhian@163.com)">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>化学 · 九年级上学期期末复习</title>
+<link rel="stylesheet" href="css/style.css">
+<style>body{--primary:#059669;--primary-light:#ecfdf5;--primary-dark:#065f46}</style>
+</head>
+<body data-subject="chemistry">
+<header class="topbar"><div class="topbar-inner">
+  <a href="index.html" class="brand"><span class="ico">🧪</span><span>化学<small>九年级上学期期末复习</small></span></a>
+  <span class="spacer"></span>
+  <button class="stat-chip clickable" id="topStat" type="button" title="点击查看历史模拟考成绩与分析">尚未开始模拟考试</button>
+  <a href="index.html" class="home-link">← 返回首页</a>
+</div>
+<div class="author-bar"><span>作者：<b>guozhian</b></span><span class="author-sep">|</span><span>邮箱：<a href="mailto:guo.zhian@163.com">guo.zhian@163.com</a></span></div>
+</header>
+<div class="wrap">
+  <div class="tabs">
+    <button class="tab-btn active" data-target="tab-kp">📚 知识点汇总</button>
+    <button class="tab-btn" data-target="tab-pr">✏️ 知识点小练习</button>
+    <button class="tab-btn" data-target="tab-ex">📝 期末模拟考试</button>
+  </div>
+
+  <section id="tab-kp" class="tab-panel active">
+    <div class="k-toolbar">
+      <input id="kpSearch" placeholder="🔍 搜索知识点，如：二次函数 / 改革开放 / by doing">
+      <button class="btn ghost sm" id="reciteBtn">背诵模式（遮挡自测）</button>
+      <button class="btn ghost sm" id="expandBtn">展开全部</button>
+      <button class="btn ghost sm" id="collapseBtn">收起全部</button>
+      <span class="muted" id="kpCount"></span>
+    </div>
+    <div class="hint">💡 背诵建议：先自行回忆要点，再点击模糊内容揭晓；<b>点击知识点标题</b>可打开详情页查看参考资料原图、公式与相关练习；点「去练习」直接做题，全部答对自动标记「已通关」。</div>
+    <div id="kpList"></div>
+  </section>
+
+  <section id="tab-pr" class="tab-panel">
+    <div class="card" id="prSetup">
+      <h2 style="font-size:20px;margin-bottom:6px">知识点小练习</h2>
+      <p class="muted" style="margin-bottom:18px">按知识点和难度筛选题目，逐题作答即时反馈；基础满分 60 分、提高 80 分、难点 100 分（5 题），全部答对后该知识点自动标记「已通关」。</p>
+      <div class="setup-row"><label>选择知识点</label>
+        <select id="prKpSelect" class="select"></select>
+      </div>
+      <div class="setup-row"><label>难度</label>
+        <select id="prLevelSelect" class="select">
+          <option value="">全部难度</option>
+          <option value="基础">基础</option>
+          <option value="中等">提高</option>
+          <option value="较难">难点</option>
+        </select>
+      </div>
+      <div class="setup-row"><label>练习数量</label>
+        <div class="seg"><button data-n="10">10 题</button><button data-n="15">15 题</button><button class="on" data-n="5">5 题</button></div>
+      </div>
+      <div class="hint" id="prAvail" style="margin-top:12px"></div>
+      <div style="margin-top:20px"><button class="btn" id="prStart">开始练习 →</button></div>
+    </div>
+    <div id="prMain" style="display:none"></div>
+  </section>
+
+  <section id="tab-ex" class="tab-panel">
+    <div class="card exam-setup" id="examSetup">
+      <h2 style="font-size:20px;margin-bottom:6px">期末模拟考试</h2>
+      <p class="muted" style="margin-bottom:18px">随机抽取试题组卷，限时作答，交卷后自动计分并分析失分点、易错题及相关知识点。</p>
+      <div class="setup-row"><label>试卷题量</label><div class="seg" id="examSegCount"></div></div>
+      <div class="setup-row"><label>考试时长</label><div class="seg" id="examSegMin"></div></div>
+      <div style="margin-top:22px"><button class="btn" id="examStart">开始考试 →</button></div>
+      <p class="muted" style="margin-top:16px;font-size:12px">注：考试过程中请勿刷新页面；成绩与错题记录保存在本机浏览器中。</p>
+    </div>
+    <div id="examMain" style="display:none">
+      <div class="exam-bar" id="examBar">
+        <span>⏱ 剩余时间</span><span class="timer" id="timer">00:00</span>
+        <span class="spacer"></span><span class="progress-text">按顺序作答 · 可点击右侧题号跳转</span>
+      </div>
+      <div class="exam-layout" id="examLayout">
+        <div id="exBody"></div>
+        <aside class="answer-card" id="answerCard"></aside>
+      </div>
+      <div id="examReport" style="display:none"></div>
+    </div>
+  </section>
+
+  <div class="muted" style="text-align:center;margin-top:34px;font-size:12px" id="footStat"></div>
+</div>
+<script>
+  var seg = document.querySelector('#prSetup .seg');
+  seg.onclick = function(e) {
+    if (e.target.tagName !== 'BUTTON') return;
+    seg.querySelectorAll('button').forEach(function(b) { b.classList.remove('on'); });
+    e.target.classList.add('on');
+    document.getElementById('prCount').value = e.target.getAttribute('data-n');
+  };
+</script>
+<input type="hidden" id="prCount" value="5">
+<script src="data/chemistry.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
